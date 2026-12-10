@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solivé | Business Funding</title>
+<meta name="description" content="Solivé is an independent funding brokerage. Compare business financing options from third party funding partners in plain language.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17302B;--green:#1F4A41;--gold:#B8944B;--mist:#F3F6F2;--line:#DDE3DC;--serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.bar{background:var(--green);color:#E6EFEA;font-size:13px}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.wm{display:block;text-align:center}
+.wm b{display:block;font:600 26px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.28em;margin-right:-.28em;color:var(--green)}
+.wm i{display:block;height:1px;background:var(--gold);margin:7px 0 6px}
+.wm small{display:block;font:500 8px var(--sans);letter-spacing:.45em;margin-right:-.45em;text-transform:uppercase;color:var(--gold)}
+.links{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:500}
+.links a,.links button.dd{display:inline-flex;align-items:center;text-decoration:none;background:none;border:0;font:inherit;color:inherit;cursor:pointer;min-height:44px;padding:0;white-space:nowrap}
+.links a.cta{background:var(--green);color:#fff!important;padding:0 22px!important;border-radius:4px;display:inline-flex;align-items:center;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+.hamb{display:none;min-height:44px;min-width:44px;background:none;border:1.5px solid var(--green);border-radius:4px;color:var(--green);font:600 14px var(--sans)}
+.mega{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(0,0,0,.08)}
+.mega.open{display:block}
+.mega .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;padding-top:22px;padding-bottom:22px}
+.mega a{text-decoration:none;font-size:15px;line-height:2.1}
+.mega a:hover{color:var(--green);text-decoration:underline}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;background:url('https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1800') center right/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.86) 42%,rgba(255,255,255,.1) 78%)}
+.hero .wrap{position:relative;padding-top:72px;padding-bottom:72px;width:100%}
+.eyebrow{font:600 12px var(--sans);letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0}
+h1{font-size:64px;line-height:1.05;margin:16px 0 18px;max-width:600px}
+h2{font-size:44px;line-height:1.1}
+.lead{font-size:19px;color:#33504a;max-width:540px;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 32px;border-radius:4px;font:700 14px var(--sans);letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--green);cursor:pointer}
+.btn.p{background:var(--green);color:#fff}
+.btn.s{background:#fff;color:var(--green)}
+.strip{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;padding-top:20px;padding-bottom:20px;font:600 13px var(--sans);letter-spacing:1.5px;text-transform:uppercase;color:var(--green)}
+section{padding:84px 0}
+.center{text-align:center;margin-bottom:32px}
+.prod{display:flex;flex-wrap:wrap;gap:48px}
+.prod .side{flex:1 1 300px}
+.prod .main{flex:2 1 520px;background:var(--mist);border-radius:14px;padding:36px}
+.tabbtn{display:block;width:100%;text-align:left;min-height:52px;padding:0 20px;margin-top:8px;border-radius:4px;border:1.5px solid var(--green);background:transparent;color:var(--ink);font:600 15px var(--sans);cursor:pointer}
+.tabbtn[aria-pressed=true]{background:var(--green);color:#fff}
+.plist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;margin-top:18px}
+.plist div{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tile{position:relative;border-radius:14px;overflow:hidden;min-height:300px;background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.tile div{width:100%;padding:60px 22px 20px;background:linear-gradient(0deg,rgba(255,255,255,.96),rgba(255,255,255,0))}
+.tile b{font:600 24px var(--serif);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:28px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--green);background:transparent;color:var(--ink);font:500 14px var(--sans);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);color:#fff}
+.how{background:var(--green);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps div{border-top:2px solid #D9BC7A;padding-top:16px}
+.steps b{font:600 36px var(--serif);color:#D9BC7A;display:block}
+.apply{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
+.apply>div{flex:1 1 420px;min-width:0}
+.apply img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin-bottom:24px}
+.form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;box-shadow:0 18px 40px rgba(20,40,35,.08)}
+.prog{display:flex;gap:8px;margin:14px 0 6px}
+.prog div{flex:1;font-size:12px;font-weight:500}
+.prog div i{display:block;height:5px;border-radius:3px;background:var(--line);margin-top:6px}
+.prog div.on i{background:var(--green)}
+.prog div.on{font-weight:700}
+.pane{display:none;padding-top:14px}
+.pane.on{display:block}
+label{display:block;font:600 13px var(--sans);margin-top:12px}
+input[type=text],input[type=email],input[type=tel],select,textarea{display:block;width:100%;margin-top:6px;min-height:46px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font:15px var(--sans);background:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opts button{min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:500 14px var(--sans);cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chk{display:flex;gap:10px;font:13px/1.5 var(--sans);font-weight:400;margin-top:14px}
+.chk input{width:20px;height:20px;margin-top:2px;flex:none}
+.row{display:flex;gap:10px;margin-top:20px}
+.row .btn{flex:1;justify-content:center}
+.err{color:#9b2c2c;font-size:14px;margin-top:10px;min-height:20px}
+.note{font-size:12px;color:#5d6b66;margin-top:14px}
+.faq{max-width:860px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font:600 20px var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font:400 26px var(--sans);color:var(--gold)}
+.faq details[open] summary:after{content:"\2212"}
+.faq p{margin:8px 0 0}
+footer{background:var(--ink);color:#C3D2CD;padding:56px 0;font-size:13px;line-height:1.8}
+footer .logo{font:600 28px var(--serif);color:#fff;margin-bottom:10px}
+@media(max-width:900px){
+.wrap{padding:0 20px}
+h1{font-size:42px}h2{font-size:34px}
+.hamb{display:inline-block}
+.links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:12px 20px 20px;border-bottom:1px solid var(--line)}
+.links.open{display:flex}
+.links .cta{margin-top:10px}
+.mega{position:static;box-shadow:none}
+.mega .grid{grid-template-columns:1fr}
+.tiles,.steps{grid-template-columns:1fr}
+.plist{grid-template-columns:1fr}
+.hero:before{background:rgba(255,255,255,.88)}
+section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><span id="lic"></span><span id="contact"></span></div></div>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><span class="wm"><b>SOLIVÉ</b><i></i><small>Business Funding</small></span></a>
+<button class="hamb" id="hamb" aria-expanded="false">Menu</button>
+<nav class="links" id="links" aria-label="Main">
+<a href="#top">Home</a>
+<button class="dd" id="dd" aria-expanded="false">Business Financing &#9662;</button>
+<a href="#cards">Credit Cards</a>
+<a href="#cards">Merchant Services</a>
+<a href="#industries">Industries</a>
+<a href="#how">How It Works</a>
+<a href="#faq">FAQ</a>
+<a href="#apply" class="cta">Apply Now</a>
+</nav>
+</div>
+<div class="mega" id="mega"><div class="wrap grid" id="megagrid"></div></div>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Independent funding brokerage</div>
+<h1>Capital for the business you are building.</h1>
+<p class="lead">Discreet, personal guidance across a network of funding partners. Compare options and know every term before you decide.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn p" href="#apply">Apply Now</a><a class="btn s" href="#products">Explore Financing</a></div>
+</div></div>
+
+<section id="products"><div class="wrap prod">
+<div class="side"><div class="eyebrow">Financial products</div><h2 style="margin:10px 0 18px">Everything in one place</h2><div id="tabs"></div></div>
+<div class="main"><h3 id="tabTitle" style="font-size:32px;margin-bottom:8px"></h3><p id="tabBody" style="margin:0;font-size:17px;color:#33504a"></p><div class="plist" id="plist"></div></div>
+</div></section>
+
+<section id="industries" style="padding-top:20px"><div class="wrap">
+<div class="center"><div class="eyebrow">Industries we serve</div><h2 style="margin-top:10px">Built around your work</h2></div>
+<div class="tiles">
+<div class="tile" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=75')" role="img" aria-label="Construction site"><div><b>Construction</b>Cash flow for payroll, equipment and projects.</div></div>
+<div class="tile" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=75')" role="img" aria-label="Shop owner with a customer"><div><b>Retail and Restaurants</b>Inventory, build outs and seasonal gaps.</div></div>
+<div class="tile" style="background-image:url('https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=900')" role="img" aria-label="Team meeting"><div><b>Professional Services</b>Working capital for growing firms.</div></div>
+</div>
+<div class="chips" id="chips"></div>
+<p id="indNote" style="text-align:center;max-width:640px;margin:18px auto 0;color:#33504a"></p>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+<div class="center"><div class="eyebrow" style="color:#D9BC7A">How it works</div><h2 style="margin-top:10px">Four steps to a decision</h2></div>
+<div class="steps">
+<div><b>01</b>Submit a funding inquiry.</div>
+<div><b>02</b>Explore options through our partner network.</div>
+<div><b>03</b>Review available offers and terms.</div>
+<div><b>04</b>Complete the provider's approval and funding process.</div>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-size:14px;color:#CFE0DA">Approval and final terms are determined by the funding provider.</p>
+</div></section>
+
+<section id="cards"><div class="wrap" style="max-width:860px;text-align:center">
+<div class="eyebrow">Credit cards and merchant services</div>
+<h2 style="margin:10px 0 14px">Coming soon</h2>
+<p style="color:#33504a;font-size:17px;margin:0">Business and personal credit cards, card processing and merchant accounts will appear here once partner agreements are confirmed. Ask us in the meantime and we will point you the right way.</p>
+</div></section>
+
+<section id="apply" style="padding-top:20px"><div class="wrap apply">
+<div><img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Two people shaking hands" loading="lazy"><h2 style="font-size:40px;margin-bottom:12px">Start with a conversation.</h2><p style="font-size:17px;color:#33504a;margin:0">Tell us a little. We will come back with options, in plain language. Sensitive documents are only collected through your funding partner's secure portal.</p></div>
+<div>
+<form class="form" id="form" novalidate>
+<div class="eyebrow">Funding inquiry</div>
+<h3 style="font-size:30px;margin:8px 0 6px">Tell us what you need</h3>
+<div class="prog" id="prog"><div class="on">1. Funding<i></i></div><div>2. Business<i></i></div><div>3. You<i></i></div></div>
+<div class="pane on" data-step="0">
+<label>What is the funding for?</label><div class="opts" data-name="need"></div>
+<label>Requested amount</label><div class="opts" data-name="amount"></div>
+<label>How soon do you need it?<select name="timing"><option value="">Choose one</option><option>Within a week</option><option>Within a month</option><option>Just exploring</option></select></label>
+</div>
+<div class="pane" data-step="1">
+<label>Legal business name<input type="text" name="business" autocomplete="organization"></label>
+<label>State of operation<input type="text" name="state" autocomplete="address-level1"></label>
+<label>Time in business<select name="tib"><option value="">Choose one</option><option>Under 6 months</option><option>6 to 12 months</option><option>1 to 2 years</option><option>2 years or more</option></select></label>
+<label>Average monthly revenue<input type="text" name="revenue" placeholder="An estimate is fine"></label>
+</div>
+<div class="pane" data-step="2">
+<label>Full name<input type="text" name="name" autocomplete="name"></label>
+<label>Email<input type="email" name="email" autocomplete="email"></label>
+<label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+<label class="chk"><input type="checkbox" name="consent" id="consent">I agree to the Privacy Policy and authorize Solivé to share my information with selected financing partners.</label>
+<label class="chk"><input type="checkbox" name="marketing">Optional: send me marketing messages.</label>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="row"><button type="button" class="btn s" id="back" style="display:none">Back</button><button type="button" class="btn p" id="next">Continue</button></div>
+<p class="note">Please do not enter Social Security numbers, bank statements or banking logins here. Funding partners collect those through their own secure portals.</p>
+</form>
+<div class="form" id="done" style="display:none;text-align:center"><h3 style="font-size:28px">Thank you. Your inquiry is in.</h3><p id="doneMsg" style="margin:10px 0 0"></p></div>
+</div>
+</div></section>
+
+<section id="faq" style="background:var(--mist)"><div class="wrap faq">
+<div class="center"><h2>Frequently asked questions</h2></div>
+<details><summary>What can I use business funding for?</summary><p>Most owners use it for working capital, equipment, inventory, payroll gaps, renovations, marketing or opening a new location. Tell us the goal and we will look at options that fit it.</p></details>
+<details><summary>What types of financing can you help me explore?</summary><p>Small business loans, lines of credit, working capital, merchant cash advances, equipment financing and leasing, invoice factoring, inventory financing and more, all through our network of funding partners.</p></details>
+<details><summary>Can I compare more than one offer?</summary><p>Yes. Because we work with multiple funding partners, you can review available offers side by side, and we explain the cost and terms of each in plain language.</p></details>
+<details><summary>What do I need to start?</summary><p>A short inquiry with your funding need, business details and contact information. Documents are collected later through your funding partner's secure portal.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo">Solivé</div>
+<p style="margin:0 0 12px">Solivé is an independent financial brokerage and referral service, not a direct lender. We connect customers with third-party financing providers and may receive compensation from our partners. All financing is subject to eligibility, underwriting, approval, and provider terms. Approval is not guaranteed. We do not charge upfront brokerage fees. Services are available only in jurisdictions where permitted.</p>
+<p style="margin:0 0 6px">Privacy Policy &nbsp;|&nbsp; Terms &nbsp;|&nbsp; Financing Disclosures &nbsp;|&nbsp; Affiliate Compensation Disclosure &nbsp;|&nbsp; Cookie Policy &nbsp;|&nbsp; Electronic Communications Consent &nbsp;|&nbsp; Accessibility &nbsp;|&nbsp; State Availability</p>
+<p style="margin:0" id="foot"></p>
+</div></footer>
+
+<script>
+const CONFIG={EMAIL:"info@solivefunding.com",PHONE:"",LICENSE:"",ADDRESS:"",FORM_ENDPOINT:""};
+const PRODUCTS=["Small Business Loans","Unsecured Business Loans","Working Capital Financing","Business Lines of Credit","Merchant Cash Advances","Equipment Financing","Equipment Leasing","Invoice Factoring","Purchase Order Financing","Inventory Financing","Revenue Based Financing","Business Acquisition Financing"];
+const INDS=[["Construction","Equipment, bridge cash flow and payroll while you wait on draws."],["Healthcare and Medical","Practice growth, equipment and working capital."],["Dental Practices","Chairs, imaging equipment and practice acquisition."],["Restaurants","Kitchen equipment, inventory and seasonal cash flow."],["Transportation and Trucking","Trucks, fuel and the gap between delivery and payment."],["Retail","Inventory ahead of busy seasons and new locations."],["Manufacturing","Machinery, materials and larger purchase orders."],["Hospitality","Renovations, seasonal staffing and guest experience upgrades."],["E-commerce","Inventory, ad spend and fulfillment."],["Automotive","Shop equipment, parts inventory and expansion."],["Professional Services","Working capital and cash flow for growing firms."],["Beauty and Wellness","Build outs, equipment and new locations."],["Technology","Hiring, product launches and runway."],["Franchise Businesses","Franchise fees, build out and equipment."],["Wholesale and Distribution","Inventory, purchase orders and invoice factoring."]];
+const TABS=[["Business financing","Business financing","Loans, lines of credit, working capital, equipment and more from our partner network. Final approval and terms are set by the funding provider."],["Credit cards","Credit cards","Compare business and personal cards by annual fee, rewards, cash back and introductory APR. You apply on the issuer or partner page."],["Merchant services","Merchant services","Card processing, merchant accounts and business bank account referrals through approved partners."]];
+const $=s=>document.querySelector(s);
+$("#lic").textContent=CONFIG.LICENSE||"[License or registration number pending]";
+$("#contact").textContent=[CONFIG.PHONE,CONFIG.EMAIL].filter(Boolean).join("  |  ");
+$("#foot").textContent=[CONFIG.LICENSE||"[License or registration number pending]",CONFIG.ADDRESS||"[Business address]",CONFIG.PHONE,CONFIG.EMAIL].filter(Boolean).join("  |  ");
+const mg=$("#megagrid");PRODUCTS.forEach(p=>{const a=document.createElement("a");a.href="#products";a.textContent=p;mg.appendChild(a)});
+const dd=$("#dd"),mega=$("#mega");
+dd.onclick=()=>{const o=mega.classList.toggle("open");dd.setAttribute("aria-expanded",o)};
+mega.addEventListener("click",e=>{if(e.target.tagName==="A")mega.classList.remove("open")});
+const hamb=$("#hamb"),links=$("#links");
+hamb.onclick=()=>{const o=links.classList.toggle("open");hamb.setAttribute("aria-expanded",o)};
+links.addEventListener("click",e=>{if(e.target.tagName==="A"&&e.target.id!=="dd")links.classList.remove("open")});
+let tab=0;
+function drawTabs(){const t=$("#tabs");t.innerHTML="";TABS.forEach((x,i)=>{const b=document.createElement("button");b.className="tabbtn";b.textContent=x[0];b.setAttribute("aria-pressed",i===tab);b.onclick=()=>{tab=i;drawTabs()};t.appendChild(b)});$("#tabTitle").textContent=TABS[tab][1];$("#tabBody").textContent=TABS[tab][2];const pl=$("#plist");pl.innerHTML="";if(tab===0)PRODUCTS.forEach(p=>{const d=document.createElement("div");d.textContent=p;pl.appendChild(d)})}
+drawTabs();
+let ind=0;
+function drawInd(){const c=$("#chips");c.innerHTML="";INDS.forEach((x,i)=>{const b=document.createElement("button");b.className="chip";b.textContent=x[0];b.setAttribute("aria-pressed",i===ind);b.onclick=()=>{ind=i;drawInd()};c.appendChild(b)});$("#indNote").innerHTML="<b></b> ";$("#indNote").firstChild.textContent=INDS[ind][0]+":";$("#indNote").append(INDS[ind][1])}
+drawInd();
+const data={};
+document.querySelectorAll(".opts").forEach(o=>{const n=o.dataset.name;const list=n==="need"?["Working capital","Equipment","Inventory","Expansion","Cash flow gap"]:["Under $25K","$25K to $100K","$100K to $250K","$250K+"];list.forEach(v=>{const b=document.createElement("button");b.type="button";b.textContent=v;b.setAttribute("aria-pressed","false");b.onclick=()=>{data[n]=v;o.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};o.appendChild(b)})});
+let step=0;const panes=[...document.querySelectorAll(".pane")],prog=[...document.querySelectorAll("#prog div")],next=$("#next"),back=$("#back"),err=$("#err");
+function show(){panes.forEach((p,i)=>p.classList.toggle("on",i===step));prog.forEach((p,i)=>p.classList.toggle("on",i<=step));back.style.display=step?"":"none";next.textContent=step===2?"Submit inquiry":"Continue";err.textContent=""}
+back.onclick=()=>{step=Math.max(0,step-1);show()};
+function val(n){return(document.querySelector('[name="'+n+'"]')||{}).value||""}
+next.onclick=async()=>{
+if(step===0&&(!data.need||!data.amount)){err.textContent="Please choose what the funding is for and an amount.";return}
+if(step===1&&(!val("business").trim()||!val("state").trim())){err.textContent="Please enter your business name and state.";return}
+if(step<2){step++;show();return}
+if(!val("name").trim()||!/^\S+@\S+\.\S+$/.test(val("email"))){err.textContent="Please enter your name and a valid email.";return}
+if(!$("#consent").checked){err.textContent="Please agree to the Privacy Policy and partner sharing to continue.";return}
+const body={need:data.need,amount:data.amount,timing:val("timing"),business:val("business"),state:val("state"),timeInBusiness:val("tib"),monthlyRevenue:val("revenue"),name:val("name"),email:val("email"),phone:val("phone"),marketingConsent:document.querySelector('[name="marketing"]').checked,consent:true};
+next.disabled=true;
+let msg="";
+if(CONFIG.FORM_ENDPOINT){try{const r=await fetch(CONFIG.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;msg="We received your inquiry and will be in touch soon."}catch(e){err.textContent="Something went wrong sending your inquiry. Please try again or contact us directly.";next.disabled=false;return}}
+else if(CONFIG.EMAIL){location.href="mailto:"+CONFIG.EMAIL+"?subject="+encodeURIComponent("Funding inquiry")+"&body="+encodeURIComponent(Object.entries(body).map(([k,v])=>k+": "+v).join("\n"));msg="Your email app should open with your inquiry ready to send."}
+else{msg="The inquiry form is not connected yet, so nothing was sent."}
+$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent=msg;
+};
+</script>
+</body>
+</html>
