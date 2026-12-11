@@ -230,7 +230,7 @@ const TABS=[["Business financing","Business financing","Loans, lines of credit, 
 const $=s=>document.querySelector(s);
 $("#lic").textContent=CONFIG.LICENSE||"";
 $("#contact").textContent=[CONFIG.PHONE,CONFIG.EMAIL].filter(Boolean).join("  |  ");
-$("#foot").textContent=[CONFIG.LICENSE||"[License or registration number pending]",CONFIG.ADDRESS||"[Business address]",CONFIG.PHONE,CONFIG.EMAIL].filter(Boolean).join("  |  ");
+$("#foot").textContent=[CONFIG.LICENSE,CONFIG.ADDRESS||"[Business address]",CONFIG.PHONE,CONFIG.EMAIL].filter(Boolean).join("  |  ");
 const mg=$("#megagrid");PRODUCTS.forEach(p=>{const a=document.createElement("a");a.href="#products";a.textContent=p;mg.appendChild(a)});
 const dd=$("#dd"),mega=$("#mega");
 dd.onclick=()=>{const o=mega.classList.toggle("open");dd.setAttribute("aria-expanded",o)};
