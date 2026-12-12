@@ -1,5 +1,5 @@
 (function(){
-var CONFIG={"EMAIL": "info@solivefunding.com", "FORM_ENDPOINT": "https://formspree.io/f/xeakaozr", "GA_ID": ""};
+var CONFIG={"EMAIL": "info@solivefunding.com", "FORM_ENDPOINT": "https://formspree.io/f/xeakaozr", "GA_ID": "G-S71Y0K0LJX"};
 var $=function(s){return document.querySelector(s)};
 var gaOn=false;
 function track(n,p){try{if(gaOn&&window.gtag)window.gtag("event",n,p||{})}catch(e){}}
