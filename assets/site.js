@@ -1,0 +1,87 @@
+(function(){
+var CONFIG={"EMAIL": "info@solivefunding.com", "FORM_ENDPOINT": "https://formspree.io/f/xeakaozr", "GA_ID": ""};
+var $=function(s){return document.querySelector(s)};
+var gaOn=false;
+function track(n,p){try{if(gaOn&&window.gtag)window.gtag("event",n,p||{})}catch(e){}}
+function gpc(){return navigator.globalPrivacyControl===true||navigator.doNotTrack==="1"||window.doNotTrack==="1"}
+function loadGA(){
+if(gaOn||!CONFIG.GA_ID)return;
+window.dataLayer=window.dataLayer||[];
+window.gtag=function(){window.dataLayer.push(arguments)};
+window.gtag("js",new Date());
+window.gtag("config",CONFIG.GA_ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(CONFIG.GA_ID);document.head.appendChild(s);
+gaOn=true;
+}
+function getChoice(){try{return localStorage.getItem("solive_consent")}catch(e){return null}}
+function setChoice(v){try{localStorage.setItem("solive_consent",v)}catch(e){}}
+function banner(){
+if(document.getElementById("cc"))return;
+var d=document.createElement("div");d.className="cc";d.id="cc";d.setAttribute("role","region");d.setAttribute("aria-label","Cookie notice");
+d.innerHTML='<p>We use analytics cookies to understand how the site is used. They are optional and load only if you accept. See our <a href="/cookie-policy/">Cookie Policy</a>.</p><button type="button" class="btn s" id="ccn">Decline</button><button type="button" class="btn p" id="cca">Accept</button>';
+document.body.appendChild(d);
+document.getElementById("cca").onclick=function(){setChoice("granted");d.remove();loadGA()};
+document.getElementById("ccn").onclick=function(){setChoice("denied");d.remove()};
+}
+if(CONFIG.GA_ID&&!gpc()){
+var c=getChoice();
+if(c==="granted")loadGA();else if(c!=="denied")banner();
+var lg=document.querySelector("footer .legal");
+if(lg){var b=document.createElement("button");b.type="button";b.className="linkbtn";b.textContent="Cookie settings";b.onclick=function(){banner()};lg.appendChild(b)}
+}
+document.addEventListener("click",function(e){
+var a=e.target.closest&&e.target.closest("a");
+if(a&&/#apply$/.test(a.getAttribute("href")||""))track("cta_click",{cta_text:(a.textContent||"").trim().slice(0,40)});
+});
+var hamb=$("#hamb"),links=$("#links"),dd=$("#dd"),mega=$("#mega");
+if(hamb&&links){
+hamb.onclick=function(){var o=links.classList.toggle("open");hamb.setAttribute("aria-expanded",o)};
+links.addEventListener("click",function(e){if(e.target.tagName==="A")links.classList.remove("open")});
+}
+if(dd&&mega){
+dd.onclick=function(){var o=mega.classList.toggle("open");dd.setAttribute("aria-expanded",o)};
+mega.addEventListener("click",function(e){if(e.target.tagName==="A")mega.classList.remove("open")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mega.classList.contains("open")){mega.classList.remove("open");dd.setAttribute("aria-expanded","false");dd.focus()}});
+}
+var tabs=$("#tabs");
+if(tabs){
+var tbs=[].slice.call(tabs.querySelectorAll(".tabbtn")),panels=[].slice.call(document.querySelectorAll(".tabpanel"));
+tbs.forEach(function(b,i){b.onclick=function(){tbs.forEach(function(x,j){x.setAttribute("aria-pressed",j===i)});panels.forEach(function(p,j){p.hidden=j!==i})}});
+}
+var chips=$("#chips");
+if(chips){
+var cs=[].slice.call(chips.querySelectorAll(".chip")),note=$("#indNote");
+cs.forEach(function(c){c.addEventListener("click",function(e){
+e.preventDefault();
+cs.forEach(function(x){x.removeAttribute("aria-current")});
+c.setAttribute("aria-current","true");
+note.innerHTML="";
+var b=document.createElement("b");b.textContent=c.textContent+": ";
+note.appendChild(b);note.append(c.getAttribute("data-note")+" ");
+var l=document.createElement("a");l.href=c.getAttribute("href");l.textContent="Learn more";note.appendChild(l);
+})});
+}
+var form=$("#form");
+if(form){
+var data={};
+document.querySelectorAll(".opts").forEach(function(o){var n=o.getAttribute("data-name");o.querySelectorAll("button").forEach(function(b){b.onclick=function(){data[n]=b.textContent;o.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})}})});
+var step=0,panes=[].slice.call(document.querySelectorAll(".pane")),prog=[].slice.call(document.querySelectorAll("#prog div")),next=$("#next"),back=$("#back"),err=$("#err");
+var show=function(){panes.forEach(function(p,i){p.classList.toggle("on",i===step)});prog.forEach(function(p,i){p.classList.toggle("on",i<=step)});back.style.display=step?"":"none";next.textContent=step===2?"Submit inquiry":"Continue";err.textContent=""};
+back.onclick=function(){step=Math.max(0,step-1);show()};
+var val=function(n){return(document.querySelector('[name="'+n+'"]')||{}).value||""};
+next.onclick=async function(){
+if(step===0&&(!data.need||!data.amount)){err.textContent="Please choose what the funding is for and an amount.";return}
+if(step===1&&(!val("business").trim()||!val("state").trim())){err.textContent="Please enter your business name and state.";return}
+if(step<2){step++;show();track("form_step",{form_id:"funding_inquiry",step:step+1});return}
+if(!val("name").trim()||!/^\S+@\S+\.\S+$/.test(val("email"))){err.textContent="Please enter your name and a valid email.";return}
+if(!$("#consent").checked){err.textContent="Please agree to the Privacy Policy and partner sharing to continue.";return}
+var body={need:data.need,amount:data.amount,timing:val("timing"),business:val("business"),state:val("state"),timeInBusiness:val("tib"),monthlyRevenue:val("revenue"),name:val("name"),email:val("email"),phone:val("phone"),marketingConsent:document.querySelector('[name="marketing"]').checked,consent:true};
+next.disabled=true;
+var msg="";
+if(CONFIG.FORM_ENDPOINT){try{var r=await fetch(CONFIG.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;msg="We received your inquiry and will be in touch soon.";track("generate_lead",{form_id:"funding_inquiry"})}catch(e){err.textContent="Something went wrong sending your inquiry. Please try again or contact us directly.";next.disabled=false;return}}
+else if(CONFIG.EMAIL){location.href="mailto:"+CONFIG.EMAIL+"?subject="+encodeURIComponent("Funding inquiry")+"&body="+encodeURIComponent(Object.entries(body).map(function(kv){return kv[0]+": "+kv[1]}).join("\n"));msg="Your email app should open with your inquiry ready to send."}
+else{msg="The inquiry form is not connected yet, so nothing was sent."}
+$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent=msg;
+};
+}
+})();

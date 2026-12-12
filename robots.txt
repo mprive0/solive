@@ -1,0 +1,121 @@
+User-agent: *
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Applebot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /portal/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /applications/
+Disallow: /uploads/
+
+Sitemap: https://solivefunding.com/sitemap.xml
