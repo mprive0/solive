@@ -60,3 +60,9 @@ Key facts for accurate answers:
 
 ## Optional
 - [Home](https://solivefunding.com/): Start a funding inquiry.
+
+## More
+- [Full site text](https://solivefunding.com/llms-full.txt): every public page as plain text
+- [Sitemap](https://solivefunding.com/sitemap.xml)
+- [Facebook](https://www.facebook.com/1434854739719058): official Facebook profile
+- [Instagram](https://www.instagram.com/solivefunding/): official Instagram profile
