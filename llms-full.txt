@@ -1361,7 +1361,7 @@ Home
  Solivé Funding
  Electronic Communications Consent
  Last updated December 11, 2026.
- When you submit a funding inquiry, you agree that Solivé Funding, a trade name of Sun Queen Acres LLC, may contact you about it by email, phone or text message at the contact details you provide.
+ When you submit a funding inquiry, you agree that Solivé may contact you about it by email, phone or text message at the contact details you provide.
  What we send
  We send messages about your inquiry, such as follow up questions, financing options and next steps. If you opt in to marketing, we may also send marketing messages. Opting in to marketing is optional and is not required to receive our services.
  Message rates
@@ -1407,7 +1407,7 @@ Home
  Solivé Funding
  Privacy Policy
  Last updated December 11, 2026.
- This policy explains how Sun Queen Acres LLC, doing business as Solivé Funding ("Solivé", "we", "us"), handles information on solivefunding.com. Solivé is an independent financial brokerage and referral service, not a direct lender.
+ This policy explains how Solivé Funding ("Solivé", "we", "us") handles information on solivefunding.com. Solivé is an independent financial brokerage and referral service, not a direct lender.
  Information we collect
  When you submit a funding inquiry, we collect what you enter: the purpose and amount of funding, timing, business name, state, time in business, estimated monthly revenue, your name, email and phone number, and your consent choices. We ask you not to enter Social Security numbers, bank statements or banking logins, and our form does not request them.
  If you accept analytics cookies, we also collect general usage information such as pages viewed, device and browser type and approximate location, through Google Analytics.
@@ -1467,7 +1467,7 @@ Home
  Last updated December 11, 2026.
  By using solivefunding.com you agree to these terms. If you do not agree, please do not use the website.
  What Solivé does
- Solivé Funding, a trade name of Sun Queen Acres LLC, is an independent financial brokerage and referral service, not a direct lender. We connect business owners with third party financing providers. We do not make credit decisions, and we are not a party to any agreement between you and a funding provider.
+ Solivé Funding is an independent financial brokerage and referral service, not a direct lender. We connect business owners with third party financing providers. We do not make credit decisions, and we are not a party to any agreement between you and a funding provider.
  No guarantee of approval
  Submitting an inquiry does not guarantee an offer or funding. All financing is subject to eligibility, underwriting, approval and provider terms. Rates, fees and terms are set by the funding provider.
  Information you provide
