@@ -65,6 +65,7 @@ var form=$("#form");
 if(form){
 var data={};
 document.querySelectorAll(".opts").forEach(function(o){var n=o.getAttribute("data-name");o.querySelectorAll("button").forEach(function(b){b.onclick=function(){data[n]=b.textContent;o.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})}})});
+try{var qs=new URLSearchParams(location.search);["need","amount"].forEach(function(n){var v=qs.get(n),o=document.querySelector('.opts[data-name="'+n+'"]');if(v&&o)o.querySelectorAll("button").forEach(function(b){if(b.textContent===v)b.click()})});[["tib","tib"],["credit","credit"],["fin","financing"]].forEach(function(p){var v=qs.get(p[0]),s=document.querySelector('[name="'+p[1]+'"]');if(v&&s&&[].some.call(s.options,function(x){return x.text===v}))s.value=v});var rv=qs.get("rev"),ri=document.querySelector('[name="revenue"]');if(rv&&ri&&!ri.value)ri.value=rv}catch(e){}
 var step=0,panes=[].slice.call(document.querySelectorAll(".pane")),prog=[].slice.call(document.querySelectorAll("#prog div")),next=$("#next"),back=$("#back"),err=$("#err");
 var show=function(){panes.forEach(function(p,i){p.classList.toggle("on",i===step)});prog.forEach(function(p,i){p.classList.toggle("on",i<=step)});back.style.display=step?"":"none";next.textContent=step===2?"Submit inquiry":"Continue";err.textContent=""};
 back.onclick=function(){step=Math.max(0,step-1);show()};
@@ -75,7 +76,7 @@ if(step===1&&(!val("business").trim()||!val("state").trim())){err.textContent="P
 if(step<2){step++;show();track("form_step",{form_id:"funding_inquiry",step:step+1});return}
 if(!val("name").trim()||!/^\S+@\S+\.\S+$/.test(val("email"))){err.textContent="Please enter your name and a valid email.";return}
 if(!$("#consent").checked){err.textContent="Please agree to the Privacy Policy and partner sharing to continue.";return}
-var body={need:data.need,amount:data.amount,timing:val("timing"),business:val("business"),state:val("state"),timeInBusiness:val("tib"),monthlyRevenue:val("revenue"),name:val("name"),email:val("email"),phone:val("phone"),marketingConsent:document.querySelector('[name="marketing"]').checked,consent:true};
+var body={need:data.need,amount:data.amount,timing:val("timing"),business:val("business"),state:val("state"),timeInBusiness:val("tib"),monthlyRevenue:val("revenue"),creditScore:val("credit"),existingFinancing:val("financing"),name:val("name"),email:val("email"),phone:val("phone"),marketingConsent:document.querySelector('[name="marketing"]').checked,consent:true};
 next.disabled=true;
 var msg="";
 if(CONFIG.FORM_ENDPOINT){try{var r=await fetch(CONFIG.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;msg="We received your inquiry and will be in touch soon.";track("generate_lead",{form_id:"funding_inquiry"})}catch(e){err.textContent="Something went wrong sending your inquiry. Please try again or contact us directly.";next.disabled=false;return}}

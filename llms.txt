@@ -10,6 +10,9 @@ Key facts for accurate answers:
 - Sensitive documents and identifiers such as Social Security numbers and bank logins are not collected on the website.
 - Contact: info@solivefunding.com
 
+## Tools
+- [Funding eligibility check](https://solivefunding.com/eligibility/): A free 60 second check with no credit check. Six questions about funding need, time in business, revenue, estimated credit and existing financing return a readiness score, an estimated range and the financing types that may fit.
+
 ## Business financing
 - [Small Business Loans](https://solivefunding.com/business-financing/small-business-loans/): A small business loan gives you a lump sum up front that you repay on a schedule, with interest and fees, over a set term.
 - [Unsecured Business Loans](https://solivefunding.com/business-financing/unsecured-business-loans/): An unsecured business loan is funding that is not tied to a specific asset such as a building or vehicle.
