@@ -22,7 +22,7 @@ a={};
 form.querySelectorAll(".opts button").forEach(function(b){b.setAttribute("aria-pressed","false")});
 render();
 };
-function fmt(n){if(n>=1000000)return "$"+(Math.round(n/100000)/10)+"M";return "$"+Math.max(5,Math.round(n/5000)*5)+"K"}
+function fmt(n){if(n>=1000000)return "$"+(Math.round(n/100000)/10)+"M";return "$"+Math.max(10,Math.round(n/5000)*5)+"K"}
 function el(tag,cls,text){var d=document.createElement(tag);if(cls)d.className=cls;if(text!==undefined)d.textContent=text;return d}
 function render(){
 var n=Q.filter(function(q){return a[q]!==undefined}).length;

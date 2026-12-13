@@ -50,7 +50,7 @@ Working capital for growing firms.
  2. Business 
  3. You 
  What is the funding for? Working capital Equipment Inventory Expansion Cash flow gap 
- Requested amount Under $25K $25K to $100K $100K to $250K $250K+ 
+ Requested amount $10K to $25K $25K to $100K $100K to $250K $250K+ 
  How soon do you need it? Choose one Within a week Within a month Just exploring 
  Legal business name 
  State of operation 
@@ -93,7 +93,7 @@ Home / Funding eligibility check
  1 What is the funding for? 
  Working capital Equipment Inventory Expansion Cash flow gap 
  2 How much do you need? 
- Under $25K $25K to $100K $100K to $250K $250K+ 
+ $10K to $25K $25K to $100K $100K to $250K $250K+ 
  3 How long have you been in business? 
  Under 6 months 6 to 12 months 1 to 2 years 2 years or more 
  4 Average monthly revenue 
@@ -136,6 +136,7 @@ Home
  Solivé Funding
  Business financing options
  Compare the main types of small business financing in plain language. Solivé Funding is a broker, so we help you explore options from third party funding partners.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Choose a financing type
  Small Business Loans A small business loan gives you a lump sum up front that you repay on a schedule, with interest and fees, over a set term. Unsecured Business Loans An unsecured business loan is funding that is not tied to a specific asset such as a building or vehicle. Working Capital Financing Working capital financing is short term funding used for the everyday costs of running a business, such as payroll, rent, inventory and supplier payments. Business Lines of Credit A business line of credit gives you access to a set credit limit that you can draw from as needed. Merchant Cash Advances A merchant cash advance, often called an MCA, provides funds in exchange for a portion of your future sales or receivables. Equipment Financing Equipment financing is a loan used to buy equipment such as vehicles, machinery, kitchen gear or medical devices. Equipment Leasing Equipment leasing lets a business use equipment for a set period in exchange for regular payments, without buying it outright. Invoice Factoring Invoice factoring lets a business sell its unpaid customer invoices to a factoring company at a discount. Purchase Order Financing Purchase order financing helps a business pay its suppliers so it can fulfill a confirmed customer order. Inventory Financing Inventory financing is a loan or line of credit that helps a business buy stock, with the inventory often serving as collateral. Revenue Based Financing Revenue based financing provides funds that you repay as a percentage of your revenue until a set total is repaid. Business Acquisition Financing Business acquisition financing helps you buy an existing business or franchise. 
  How to choose
@@ -159,6 +160,7 @@ Home
  Business financing
  Business acquisition financing
  Business acquisition financing helps you buy an existing business or franchise. Funding can come from term loans, SBA programs, seller financing or a mix, and the process is usually more detailed than smaller working capital products.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You identify a business to buy and agree on price terms.
  A funding partner reviews the target business, its financials and your experience.
@@ -202,6 +204,7 @@ Home
  Business financing
  Business lines of credit
  A business line of credit gives you access to a set credit limit that you can draw from as needed. You generally pay interest on the amount you use, and as you repay, the available credit may be restored.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner approves a credit limit based on your business profile.
  You draw funds when you need them, up to the limit.
@@ -245,6 +248,7 @@ Home
  Business financing
  Equipment financing
  Equipment financing is a loan used to buy equipment such as vehicles, machinery, kitchen gear or medical devices. The equipment itself often serves as collateral, and you own it as you repay the financing.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You identify the equipment and get a quote from the seller.
  A funding partner reviews your business and the equipment being purchased.
@@ -288,6 +292,7 @@ Home
  Business financing
  Equipment leasing
  Equipment leasing lets a business use equipment for a set period in exchange for regular payments, without buying it outright. At the end of the lease you may be able to return, renew or purchase the equipment, depending on the contract.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You select the equipment you want to use.
  A funding partner reviews your business and structures lease payments.
@@ -331,6 +336,7 @@ Home
  Business financing
  Inventory financing
  Inventory financing is a loan or line of credit that helps a business buy stock, with the inventory often serving as collateral. It can smooth out the gap between paying suppliers and selling products.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You estimate the inventory you need and its cost.
  A funding partner reviews your business and the inventory involved.
@@ -374,6 +380,7 @@ Home
  Business financing
  Invoice factoring
  Invoice factoring lets a business sell its unpaid customer invoices to a factoring company at a discount. You typically receive a portion of the invoice value up front, and the rest, less the factor&#x27;s fee, once your customer pays.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You submit invoices owed to you by business customers.
  The factor advances a percentage of the invoice value.
@@ -417,6 +424,7 @@ Home
  Business financing
  Merchant cash advances
  A merchant cash advance, often called an MCA, provides funds in exchange for a portion of your future sales or receivables. Instead of an interest rate, the cost is usually shown as a factor rate, and repayment is often taken in small daily or weekly amounts or as a percentage of sales.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner reviews your recent sales or deposits.
  If you accept an offer, you receive a lump sum and agree to repay a larger fixed amount.
@@ -460,6 +468,7 @@ Home
  Business financing
  Purchase order financing
  Purchase order financing helps a business pay its suppliers so it can fulfill a confirmed customer order. Funds are used to buy the goods, and the financing is repaid when the customer pays for the order.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You receive a purchase order from a customer.
  A funding partner evaluates the order, the customer and your supplier.
@@ -503,6 +512,7 @@ Home
  Business financing
  Revenue based financing
  Revenue based financing provides funds that you repay as a percentage of your revenue until a set total is repaid. Because payments move with your sales, they can be lighter in slower periods and heavier when sales are strong.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner reviews your revenue history.
  You receive funds and agree to repay a fixed total amount.
@@ -546,6 +556,7 @@ Home
  Business financing
  Small business loans
  A small business loan gives you a lump sum up front that you repay on a schedule, with interest and fees, over a set term. Solivé Funding is a broker, so we help you explore loan options from third party funding partners instead of lending the money ourselves.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You choose an amount and a purpose, such as equipment, expansion or working capital.
  A funding partner reviews your business details and decides whether to make an offer.
@@ -589,6 +600,7 @@ Home
  Business financing
  Unsecured business loans
  An unsecured business loan is funding that is not tied to a specific asset such as a building or vehicle. Because the lender takes on more risk, terms can differ from secured financing, so it helps to compare offers closely.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You share your funding need and business details in a short inquiry.
  A funding partner evaluates your revenue, credit and time in business.
@@ -632,6 +644,7 @@ Home
  Business financing
  Working capital financing
  Working capital financing is short term funding used for the everyday costs of running a business, such as payroll, rent, inventory and supplier payments. It can come in different forms, including term loans, lines of credit and merchant cash advances.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You describe what the funds are for and how much you need.
  We explore options across funding partners that offer working capital products.
@@ -674,6 +687,7 @@ Home
  Solivé Funding
  Funding for your industry
  Different businesses have different cash flow. See how financing options line up with the way your industry earns and spends.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Industries we help
  Construction Cash flow for payroll, equipment and projects. Healthcare and Medical Practice growth, equipment and working capital. Dental Practices Chairs, imaging equipment and practice acquisition. Restaurants Kitchen equipment, inventory and seasonal cash flow. Transportation and Trucking Trucks, fuel and the gap between delivery and payment. Retail Inventory ahead of busy seasons and new locations. Manufacturing Machinery, materials and larger purchase orders. Hospitality Renovations, seasonal staffing and guest experience upgrades. E-commerce Inventory, ad spend and fulfillment. Automotive Shop equipment, parts inventory and expansion. Professional Services Working capital for growing firms. Beauty and Wellness Build outs, equipment and new locations. Technology Hiring, product launches and runway. Franchise Businesses Franchise fees, build out and equipment. Wholesale and Distribution Inventory, purchase orders and invoice factoring. 
  Important information. Solivé is an independent brokerage, not a direct lender. Rates, fees and terms are set by the funding provider, and approval is not guaranteed. We do not charge upfront brokerage fees. Examples are for illustration only. See our Financing Disclosures and State Availability .
@@ -694,6 +708,7 @@ Home
  Industries
  Automotive business funding
  Automotive businesses invest in shop equipment, parts and space. Funding can help you add bays, upgrade tools or keep parts in stock.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Shop equipment
  Lifts, diagnostic tools and alignment machines can be financed or leased.
@@ -730,6 +745,7 @@ Home
  Industries
  Beauty and wellness business funding
  Salons, spas and wellness studios invest in comfortable spaces, equipment and skilled staff. Funding can help with a build out, new tools or the early months at a new location.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Build outs and renovations
  Chairs, treatment rooms and finishes are significant costs.
@@ -766,6 +782,7 @@ Home
  Industries
  Construction business funding
  Construction businesses often pay for labor, materials and equipment long before a project pays out. Funding can help bridge those gaps, and the right product depends on how and when your customers pay.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Payroll and materials before payment
  Projects may pay on draws or after milestones, while crews and suppliers need to be paid on schedule. Working capital products and lines of credit are often explored for this gap.
@@ -802,6 +819,7 @@ Home
  Industries
  Dental practice funding
  Dental practices rely on specialized equipment and well equipped operatories. Funding can help you outfit a new office, upgrade technology or buy an existing practice.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Chairs, imaging and technology
  Digital imaging, chairs and sterilization equipment add up. Equipment financing and leasing offer different ways to pay.
@@ -838,6 +856,7 @@ Home
  Industries
  E-commerce business funding
  Online sellers spend on inventory, advertising and fulfillment before sales arrive. Funding can help you stock products and grow while keeping cash moving.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Inventory for peak periods
  Buying ahead means paying suppliers early. Inventory financing and purchase order financing are options.
@@ -874,6 +893,7 @@ Home
  Industries
  Franchise business funding
  Franchise owners pay franchise fees, build out costs and equipment before opening, and may add locations over time. Funding can support each stage.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Franchise fees and startup costs
  Initial fees and setup costs come due early.
@@ -910,6 +930,7 @@ Home
  Industries
  Healthcare and medical practice funding
  Healthcare practices invest in equipment, space and staff, and may wait on insurance reimbursements. Funding can support growth or smooth out timing, depending on the product.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Medical equipment
  Diagnostic and treatment equipment can be expensive. Equipment financing or leasing can spread the cost.
@@ -946,6 +967,7 @@ Home
  Industries
  Hospitality business funding
  Hospitality businesses balance seasonal demand with fixed costs, and guests expect well kept spaces. Funding can support renovations, staffing and slower months.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Renovations and upgrades
  Rooms, common areas and amenities need regular investment. Term loans or equipment financing can help.
@@ -982,6 +1004,7 @@ Home
  Industries
  Manufacturing business funding
  Manufacturers invest in machinery and raw materials, and often wait on customers after production. Funding can cover equipment, large orders or the timing gap before payment.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Machinery and tooling
  Equipment financing or leasing can spread the cost of production equipment.
@@ -1018,6 +1041,7 @@ Home
  Industries
  Professional services funding
  Professional services firms often pay staff and overhead before clients pay invoices. Funding can cover that timing gap or support hiring and growth.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Waiting on client payments
  Invoice factoring or a line of credit can help cover payroll while invoices are outstanding.
@@ -1054,6 +1078,7 @@ Home
  Industries
  Restaurant business funding
  Restaurants face steady costs for food, staff and rent, with sales that can rise and fall by season. Funding can help with equipment, renovations or slower periods.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Kitchen equipment and build outs
  Ovens, refrigeration and dining room upgrades are significant costs. Equipment financing and term loans are common starting points.
@@ -1090,6 +1115,7 @@ Home
  Industries
  Retail business funding
  Retailers buy inventory before they sell it, and demand often peaks around certain seasons. Funding can help you stock up, open a new store or cover slow periods.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Stocking for busy seasons
  Buying ahead takes cash. Inventory financing or a line of credit can help you prepare.
@@ -1126,6 +1152,7 @@ Home
  Industries
  Technology business funding
  Technology companies spend on talent, tools and launches, and revenue can be uneven. Funding can extend runway or support growth without giving up ownership.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Hiring and product launches
  Payroll and development costs come before revenue grows.
@@ -1162,6 +1189,7 @@ Home
  Industries
  Trucking and transportation funding
  Trucking and transportation businesses pay for fuel, drivers, insurance and maintenance up front, then wait to be paid for deliveries. Funding can cover vehicles or the wait for customer payments.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Trucks and trailers
  Vehicles are major purchases. Equipment financing or leasing spreads the cost over time.
@@ -1198,6 +1226,7 @@ Home
  Industries
  Wholesale and distribution funding
  Wholesalers and distributors buy goods in volume, hold stock and often wait to be paid. Funding can cover inventory, orders and payment timing.
+ Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
  Common funding needs
  Buying inventory in volume
  Inventory financing or a line of credit can support larger purchases.
@@ -1275,7 +1304,7 @@ Home
  How does Solivé Funding get paid?
  We may receive compensation from our funding partners when a financing is completed. We do not charge upfront brokerage fees. Our compensation can vary by partner.
  Where is Solivé Funding available?
- Services are available only in jurisdictions where permitted. Some states have registration or disclosure rules for commercial financing, and funding partners decide eligibility by state. See our state availability page for more.
+ We currently work with businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming, for business funding of more than $10,000. Funding partners also decide eligibility by state. See our state availability page for details.
  Keep reading
  Merchant cash advances How they work and what to compare. Business lines of credit Draw as needed, pay on what you use. Financing disclosures Important information about costs and approval. 
  Important information. Solivé is an independent brokerage, not a direct lender. Rates, fees and terms are set by the funding provider, and approval is not guaranteed. We do not charge upfront brokerage fees. Examples are for illustration only. See our Financing Disclosures and State Availability .
@@ -1443,8 +1472,19 @@ Home
  State Availability
  Solivé Funding
  State Availability
- Last updated December 11, 2026.
- Solivé services are available only in jurisdictions where permitted.
+ Last updated December 12, 2026.
+ We currently work with businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming. Services are available only in jurisdictions where permitted.
+ Where we work today
+ Arizona
+ Colorado
+ Idaho
+ Montana
+ New Mexico
+ Oregon
+ Washington
+ Wyoming
+ What we arrange
+ We help businesses explore business purpose funding of more than $10,000. We do not arrange consumer or personal loans, or loans secured by real estate.
  How availability works
  Availability depends on state and local law, on whether registration or licensing applies to us in your state, and on the eligibility criteria of each funding partner. A partner may offer a product in some states and not in others.
  State rules can differ
