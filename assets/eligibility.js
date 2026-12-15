@@ -44,7 +44,8 @@ var list=[
 {name:"Term loan",r:rate(tib===3&&credit>=680&&rev>=2,tib>=2&&credit>=620&&rev>=1),note:"A lump sum repaid over a set term. A good fit for expansion or a large purchase."},
 {name:"Business line of credit",r:rate(tib>=2&&credit>=650&&rev>=1,tib>=1&&credit>=600&&rev>=1),note:"Draw what you need when you need it, and pay interest only on what you use."},
 {name:"Equipment financing",r:need===1?rate(credit>=620&&tib>=1,credit>=550):2,note:need===1?"The equipment itself secures the financing, which can make approval easier.":"Best when you are buying equipment, vehicles or machinery."},
-{name:"Revenue based funding",r:rate(tib>=1&&rev>=1&&fin<=1,tib>=1&&rev>=1),note:"Based mostly on your sales, so credit matters less. Fast, but usually costs more."}
+{name:"Revenue based funding",r:rate(tib>=1&&rev>=1&&fin<=1,tib>=1&&rev>=1),note:"Based mostly on your sales, so credit matters less. Fast, but usually costs more."},
+{name:"Invoice factoring",r:need===5?rate(rev>=1,true):2,note:need===5?"Get paid now on invoices your customers owe you. Approval leans on your customers' payment history more than your credit.":"Best when customers owe you money on unpaid invoices."}
 ];
 list.forEach(function(p,i){p.i=i});
 list.sort(function(x,y){return x.r-y.r||x.i-y.i});
