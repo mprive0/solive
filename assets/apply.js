@@ -138,7 +138,7 @@ function makePdf(d,meta,sig,docs){
   doc.setFont("helvetica","normal");dl.forEach(function(t){var ls=doc.splitTextToSize(t,W-2*M);room(ls.length*13);doc.text(ls,M,y);y+=ls.length*13});y+=16;
   sec("Authorization");
   doc.setFont("helvetica","normal");doc.setFontSize(8.8);c([51,80,74],"setTextColor");
-  AUTH.forEach(function(p){var ls=doc.splitTextToSize(p,W-2*M);room(ls.length*11.5+6);doc.text(ls,M,y);y+=ls.length*11.5+6});y+=10;
+  AUTH.forEach(function(p){var ls=doc.splitTextToSize(p,W-2*M);room(ls.length*11.5+6);doc.text(ls,M,y);y+=ls.length*11.5+6});y+=10;room(20);doc.setFont("helvetica","italic");doc.text("Solivé Funding is a trade name of Sun Queen Acres LLC.",M,y);doc.setFont("helvetica","normal");y+=20;
   room(190);sec("Signature");
   var sh=62,sw=sh*sig.ratio;if(sw>250){sw=250;sh=sw/sig.ratio}var top=y+62-sh;doc.addImage(sig.url,"PNG",M,top,sw,sh,undefined,"FAST");y+=66;
   c(INK,"setDrawColor");doc.setLineWidth(.8);doc.line(M,y,M+250,y);doc.line(M+290,y,W-M,y);
