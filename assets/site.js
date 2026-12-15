@@ -82,7 +82,7 @@ var msg="";
 if(CONFIG.FORM_ENDPOINT){try{var r=await fetch(CONFIG.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;msg="We received your inquiry and will be in touch soon.";track("generate_lead",{form_id:"funding_inquiry"})}catch(e){err.textContent="Something went wrong sending your inquiry. Please try again or contact us directly.";next.disabled=false;return}}
 else if(CONFIG.EMAIL){location.href="mailto:"+CONFIG.EMAIL+"?subject="+encodeURIComponent("Funding inquiry")+"&body="+encodeURIComponent(Object.entries(body).map(function(kv){return kv[0]+": "+kv[1]}).join("\n"));msg="Your email app should open with your inquiry ready to send."}
 else{msg="The inquiry form is not connected yet, so nothing was sent."}
-$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent=msg;
+$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent=msg;try{if(CONFIG.FORM_ENDPOINT&&!$("#fullApp")){var fq=new URLSearchParams({biz:body.business,name:body.name,email:body.email,phone:body.phone,state:body.state,amt:body.amount,rev:body.monthlyRevenue}),fa=document.createElement("a");fa.id="fullApp";fa.className="btn p";fa.style.marginTop="18px";fa.href="/apply/?"+fq.toString();fa.textContent="Complete your full application";var fp=document.createElement("p");fp.style.cssText="margin:14px 0 0;font-size:14px";fp.textContent="Want a faster answer? Finish and sign your application online in about 5 minutes.";$("#done").appendChild(fp);$("#done").appendChild(fa)}}catch(e){}
 };
 }
 })();
