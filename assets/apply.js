@@ -158,6 +158,7 @@ function notify(d,meta,docs){
   try{return fetch(NOTIFY,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Signed application "+meta.app_no+": "+d.business_name,application:meta.app_no,business:d.business_name,amount:d.amount_requested,monthlyRevenue:d.monthly_revenue,useOfFunds:d.use_of_funds,owner:d.owner_name,email:d.owner_email,phone:d.owner_phone,state:d.state,documents:docs.length+" uploaded"+(d.statements_later?", statements to follow by email":""),signedPdf:"Supabase Storage, applications/"+meta.id+"/"})}).catch(function(){})}catch(e){return Promise.resolve()}
 }
 
+var MAILER="https://script.google.com/macros/s/AKfycby8u52ORyqaUhh5fi0kYSFHKHd38sYpSkRBwB60kg_Jiag5SveHWh6i9ce3dr0yY9bq/exec";function b64(blob){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(fr.result)};fr.onerror=j;fr.readAsDataURL(blob)})}async function sendMail(d,meta,docs,blob){try{var u=await b64(blob);await fetch(MAILER,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({id:meta.id,pdf:u})})}catch(e){return notify(d,meta,docs)}}
 async function submit(){
   if(!/^https:\/\//.test(SB_URL)||!window.supabase||!window.jspdf){err.textContent="Online signing is not available right now. Please email us at info@solivefunding.com.";return}
   next.disabled=true;back.disabled=true;
@@ -177,7 +178,7 @@ async function submit(){
     var sig=await sigImage(),blob=makePdf(d,meta,sig,docs),pdfPath=meta.id+"/"+meta.app_no+"-signed-application.pdf";
     var p=await sb.storage.from(BUCKET).upload(pdfPath,blob,{contentType:"application/pdf",upsert:false});if(p.error)throw p.error;
     var fin=await sb.rpc("solive_finish_application",{p_id:meta.id,p_pdf:pdfPath,p_files:up});if(fin.error)throw fin.error;
-    await notify(d,meta,docs);
+    await sendMail(d,meta,docs,blob);
     try{if(window.gtag)gtag("event","generate_lead",{form_id:"full_application"})}catch(e){}
     pdfUrl=URL.createObjectURL(blob);
     $("doneNo").textContent=meta.app_no;var a=$("doneDl");a.href=pdfUrl;a.setAttribute("download","Solive Funding Application "+meta.app_no+".pdf");
