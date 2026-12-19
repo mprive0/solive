@@ -1,6 +1,7 @@
 (function(){
 var SB_URL="https://vgmxzkedexjxdtjtbbok.supabase.co",SB_KEY="sb_publishable_BVwvS_80LfiincJzjCn8sQ_1p0xQGR1",NOTIFY="https://formspree.io/f/xeakaozr",BUCKET="applications",MAXMB=15;
 var $=function(id){return document.getElementById(id)};
+var PRODUCT=(function(){try{var q=new URLSearchParams(location.search).get("product")||"";return /^[a-z0-9-]{2,60}$/.test(q)?q:""}catch(e){return ""}})();
 var form=$("apForm");if(!form)return;
 var panes=[].slice.call(form.querySelectorAll(".pane")),prog=[].slice.call($("apProg").children),step=0;
 var err=$("apErr"),stat=$("apStatus"),next=$("apNext"),back=$("apBack");
@@ -97,7 +98,7 @@ function sigImage(){
 }
 
 function data(){
-  return{business_name:v("biz"),dba:v("dba"),ein:v("ein"),entity_type:v("entity"),industry:v("industry"),start_date:v("start"),address:v("addr"),city:v("city"),state:v("st"),zip:v("zip"),phone:v("bphone"),website:v("web"),monthly_revenue:money(v("rev")),amount_requested:money(v("amt")),use_of_funds:v("use"),existing_advances:v("adv"),advance_balance:$("balWrap").hidden?"":money(v("bal")),owner_name:v("own"),owner_title:v("ttl"),ownership_pct:v("pct"),owner_email:v("oemail"),owner_phone:v("ophone"),home_address:v("haddr"),home_city:v("hcity"),home_state:v("hst"),home_zip:v("hzip"),dob:v("dob"),ssn_last4:digits(v("ssn")).slice(-4),credit_range:v("credit"),referral_source:v("how"),referred_by:$("whoWrap").hidden?"":v("refby"),signature_method:mode,statements_later:$("later").checked,file_count:files.stm.length+files.oth.length,user_agent:navigator.userAgent.slice(0,300),consent_text:AUTH.join("\n\n")};
+  return{business_name:v("biz"),dba:v("dba"),ein:v("ein"),entity_type:v("entity"),industry:v("industry"),start_date:v("start"),address:v("addr"),city:v("city"),state:v("st"),zip:v("zip"),phone:v("bphone"),website:v("web"),monthly_revenue:money(v("rev")),amount_requested:money(v("amt")),use_of_funds:v("use"),existing_advances:v("adv"),advance_balance:$("balWrap").hidden?"":money(v("bal")),owner_name:v("own"),owner_title:v("ttl"),ownership_pct:v("pct"),owner_email:v("oemail"),owner_phone:v("ophone"),home_address:v("haddr"),home_city:v("hcity"),home_state:v("hst"),home_zip:v("hzip"),dob:v("dob"),ssn_last4:digits(v("ssn")).slice(-4),credit_range:v("credit"),referral_source:v("how"),product_interest:PRODUCT,referred_by:$("whoWrap").hidden?"":v("refby"),signature_method:mode,statements_later:$("later").checked,file_count:files.stm.length+files.oth.length,user_agent:navigator.userAgent.slice(0,300),consent_text:AUTH.join("\n\n")};
 }
 
 function stamp(iso){var d=new Date(iso);return d.toLocaleString("en-US",{timeZone:"America/Phoenix",year:"numeric",month:"long",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"})}
@@ -129,7 +130,7 @@ function makePdf(d,meta,sig,docs){
   }
   head();
   sec("Business information");
-  grid([["Business legal name",d.business_name],["DBA",d.dba],["EIN",d.ein],["Business type",d.entity_type],["Industry",d.industry],["Business start date",d.start_date],["Business address",d.address+", "+d.city+", "+d.state+" "+d.zip],["Business phone",d.phone],["Website",d.website],["Average monthly revenue",d.monthly_revenue],["Amount requested",d.amount_requested],["Use of funds",d.use_of_funds],["Current advances or loans",d.existing_advances],["Balance owed",d.advance_balance],["How they heard about us",d.referral_source?d.referral_source+(d.referred_by?": "+d.referred_by:""):"Not given"]]);
+  grid([["Business legal name",d.business_name],["DBA",d.dba],["EIN",d.ein],["Business type",d.entity_type],["Industry",d.industry],["Business start date",d.start_date],["Business address",d.address+", "+d.city+", "+d.state+" "+d.zip],["Business phone",d.phone],["Website",d.website],["Average monthly revenue",d.monthly_revenue],["Amount requested",d.amount_requested],["Use of funds",d.use_of_funds],["Current advances or loans",d.existing_advances],["Balance owed",d.advance_balance],["How they heard about us",d.referral_source?d.referral_source+(d.referred_by?": "+d.referred_by:""):"Not given"]].concat(d.product_interest?[["Product interest",d.product_interest.replace(/-/g," ")]]:[]));
   sec("Owner information");
   grid([["Owner full legal name",d.owner_name],["Title",d.owner_title],["Ownership",d.ownership_pct+"%"],["Date of birth",d.dob],["Social Security number",meta.ssn],["Estimated credit score",d.credit_range],["Email",d.owner_email],["Mobile phone",d.owner_phone],["Home address",d.home_address+", "+d.home_city+", "+d.home_state+" "+d.home_zip]]);
   sec("Documents");
@@ -155,7 +156,7 @@ function makePdf(d,meta,sig,docs){
 
 function safe(n){return String(n).replace(/[^A-Za-z0-9._-]+/g,"_").slice(-80)}
 function notify(d,meta,docs){
-  try{return fetch(NOTIFY,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Signed application "+meta.app_no+": "+d.business_name,application:meta.app_no,business:d.business_name,amount:d.amount_requested,monthlyRevenue:d.monthly_revenue,useOfFunds:d.use_of_funds,owner:d.owner_name,email:d.owner_email,phone:d.owner_phone,state:d.state,documents:docs.length+" uploaded"+(d.statements_later?", statements to follow by email":""),signedPdf:"Supabase Storage, applications/"+meta.id+"/"})}).catch(function(){})}catch(e){return Promise.resolve()}
+  try{return fetch(NOTIFY,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Signed application "+meta.app_no+": "+d.business_name,application:meta.app_no,business:d.business_name,amount:d.amount_requested,monthlyRevenue:d.monthly_revenue,useOfFunds:d.use_of_funds,owner:d.owner_name,email:d.owner_email,phone:d.owner_phone,state:d.state,documents:docs.length+" uploaded"+(d.statements_later?", statements to follow by email":"")+(d.product_interest?", product: "+d.product_interest:""),signedPdf:"Supabase Storage, applications/"+meta.id+"/"})}).catch(function(){})}catch(e){return Promise.resolve()}
 }
 
 var MAILER="https://script.google.com/macros/s/AKfycby8u52ORyqaUhh5fi0kYSFHKHd38sYpSkRBwB60kg_Jiag5SveHWh6i9ce3dr0yY9bq/exec";function b64(blob){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(fr.result)};fr.onerror=j;fr.readAsDataURL(blob)})}async function sendMail(d,meta,docs,blob){try{var u=await b64(blob);await fetch(MAILER,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({id:meta.id,pdf:u})})}catch(e){return notify(d,meta,docs)}}

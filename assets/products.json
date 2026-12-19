@@ -1,0 +1,191 @@
+{
+  "note": "Products stay off until a partner is signed and the compliance review is done. Turn one on with: python _tools/solive_products.py activate <id> --partner \"Name\" --reviewed",
+  "products": [
+    {
+      "id": "startup-business-funding",
+      "name": "Startup Business Funding",
+      "tab": "financing",
+      "active": false,
+      "partners": [],
+      "complianceReviewed": false,
+      "states": [
+        "AZ",
+        "CO",
+        "FL",
+        "GA",
+        "ID",
+        "MT",
+        "NV",
+        "NM",
+        "OR",
+        "WA",
+        "WY"
+      ],
+      "replaces": "",
+      "short": "Startup business funding helps new businesses and entrepreneurs get started, often based on the owner's personal credit and income instead of business revenue.",
+      "applyUse": "Starting a new business",
+      "learnFaq": {
+        "q": "Can a new business with no revenue get funding?",
+        "a": "Sometimes. Startup options usually rely on the owner's personal credit and income, and may include owner based loans, business credit cards or equipment financing. Each funding partner sets its own criteria, and approval is never guaranteed."
+      },
+      "disclosureTitle": "Startup business funding",
+      "disclosure": "Startup funding is offered and decided by third party funding providers. Most startup options rely on the owner's personal credit and may require a personal guarantee, which makes you personally responsible for repayment. Rates, fees and terms are set by the provider, and approval is not guaranteed.",
+      "match": {
+        "strong": [
+          {
+            "minCredit": 700,
+            "maxTib": 1
+          },
+          {
+            "minCredit": 700,
+            "maxRev": 0
+          }
+        ],
+        "explore": [
+          {
+            "minCredit": 660,
+            "maxTib": 2
+          }
+        ],
+        "noteStrong": "Strong personal credit can open owner based startup options, even before revenue builds.",
+        "note": "Options based on the owner's personal credit and income, for newer businesses."
+      }
+    },
+    {
+      "id": "0-intro-apr-business-funding",
+      "name": "0% Introductory APR Business Funding",
+      "tab": "cards",
+      "active": false,
+      "partners": [],
+      "complianceReviewed": false,
+      "states": [
+        "AZ",
+        "CO",
+        "FL",
+        "GA",
+        "ID",
+        "MT",
+        "NV",
+        "NM",
+        "OR",
+        "WA",
+        "WY"
+      ],
+      "replaces": "",
+      "short": "Business credit cards with an introductory 0% APR period can help fund purchases and cash flow for a limited time, subject to issuer approval and terms.",
+      "applyUse": "",
+      "learnFaq": {
+        "q": "How do 0% introductory APR business cards work?",
+        "a": "Some business cards charge 0% interest for a limited intro period set by the issuer. Fees may still apply, and the standard APR applies to any balance left when the period ends. Approval and terms are set by the issuer."
+      },
+      "disclosureTitle": "Introductory APR card offers",
+      "disclosure": "Card offers, introductory APR periods, standard APRs, fees and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through our links. We do not charge you a fee for card referrals, and you submit every application yourself.",
+      "match": {
+        "strong": [
+          {
+            "minCredit": 720
+          }
+        ],
+        "explore": [
+          {
+            "minCredit": 680
+          }
+        ],
+        "noteStrong": "Strong personal credit may qualify for business cards with an introductory 0% APR. Terms are set by the issuer.",
+        "note": "Business cards with an introductory 0% APR period, for owners with strong personal credit."
+      }
+    },
+    {
+      "id": "business-credit-cards",
+      "name": "Business Credit Cards",
+      "tab": "cards",
+      "active": false,
+      "partners": [],
+      "complianceReviewed": false,
+      "states": [
+        "AZ",
+        "CO",
+        "FL",
+        "GA",
+        "ID",
+        "MT",
+        "NV",
+        "NM",
+        "OR",
+        "WA",
+        "WY"
+      ],
+      "replaces": "",
+      "short": "Business credit cards give you revolving credit for business expenses, purchases and cash flow management, with terms set by the card issuer.",
+      "applyUse": "",
+      "learnFaq": {
+        "q": "Do business credit cards need business revenue?",
+        "a": "Not always. Many card issuers look mainly at the owner's personal credit and income. Issuers set their own criteria, and approval is never guaranteed."
+      },
+      "disclosureTitle": "Business credit cards",
+      "disclosure": "Card offers, APRs, fees, rewards and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through our links. We do not charge you a fee for card referrals.",
+      "match": {
+        "strong": [
+          {
+            "minCredit": 690
+          }
+        ],
+        "explore": [
+          {
+            "minCredit": 640
+          }
+        ],
+        "noteStrong": "Your estimated credit may fit many business cards. Issuers make the final decision.",
+        "note": "Revolving credit for business expenses and purchases. Issuers look mainly at personal credit."
+      }
+    },
+    {
+      "id": "sba-business-loans",
+      "name": "SBA Business Loans",
+      "tab": "financing",
+      "active": false,
+      "partners": [],
+      "complianceReviewed": false,
+      "states": [
+        "AZ",
+        "CO",
+        "FL",
+        "GA",
+        "ID",
+        "MT",
+        "NV",
+        "NM",
+        "OR",
+        "WA",
+        "WY"
+      ],
+      "replaces": "SBA loan",
+      "short": "SBA business loans are made by participating lenders and partly guaranteed by the U.S. Small Business Administration, often with longer terms.",
+      "applyUse": "",
+      "learnFaq": {
+        "q": "What is an SBA business loan?",
+        "a": "An SBA loan is made by a participating lender and partly guaranteed by the U.S. Small Business Administration. SBA loans often have longer terms and more paperwork. If a lender pays a broker a referral fee, it must be disclosed on SBA Form 159."
+      },
+      "disclosureTitle": "SBA business loans",
+      "disclosure": "SBA loans are made by participating lenders and partly guaranteed by the U.S. Small Business Administration. Solivé Funding is not an SBA lender and is not affiliated with or endorsed by the SBA. If a lender pays Solivé a referral fee, it is disclosed on SBA Form 159, which you sign, and the lender may not pass that fee on to you. Solivé does not charge applicants a fee for SBA referrals. Rates, fees, terms and approval are set by the lender under SBA rules.",
+      "match": {
+        "strong": [
+          {
+            "minTib": 3,
+            "minCredit": 680,
+            "minRev": 2,
+            "maxFin": 1
+          }
+        ],
+        "explore": [
+          {
+            "minTib": 3,
+            "minCredit": 640
+          }
+        ],
+        "noteStrong": "Often the lowest cost option, with longer terms. Usually takes a few weeks and more paperwork.",
+        "note": "Often the lowest cost option, with longer terms. Usually takes a few weeks and more paperwork."
+      }
+    }
+  ]
+}

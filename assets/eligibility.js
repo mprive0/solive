@@ -7,6 +7,7 @@ var groups={};
 Q.forEach(function(q){groups[q]=form.querySelector('.opts[data-q="'+q+'"]')});
 function labels(q){return [].slice.call(groups[q].querySelectorAll("button")).map(function(b){return b.textContent})}
 function track(n,p){try{if(window.gtag)window.gtag("event",n,p||{})}catch(e){}}
+var CFG=[];try{fetch("/assets/products.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){CFG=(d.products||[]).filter(function(p){return p.active});render()}).catch(function(){})}catch(e){}
 var started=false;
 Q.forEach(function(q){
 var bs=[].slice.call(groups[q].querySelectorAll("button"));
@@ -47,6 +48,7 @@ var list=[
 {name:"Revenue based funding",r:rate(tib>=1&&rev>=1&&fin<=1,tib>=1&&rev>=1),note:"Based mostly on your sales, so credit matters less. Fast, but usually costs more."},
 {name:"Invoice factoring",r:need===5?rate(rev>=1,true):2,note:need===5?"Get paid now on invoices your customers owe you. Approval leans on your customers' payment history more than your credit.":"Best when customers owe you money on unpaid invoices."}
 ];
+CFG.forEach(function(p){var m=p.match||{};var ok=function(arr){return (arr||[]).some(function(c){return (c.minCredit==null||credit>=c.minCredit)&&(c.minTib==null||tib>=c.minTib)&&(c.maxTib==null||tib<=c.maxTib)&&(c.minRev==null||rev>=c.minRev)&&(c.maxRev==null||rev<=c.maxRev)&&(c.maxFin==null||fin<=c.maxFin)})};var r=ok(m.strong)?0:ok(m.explore)?1:2;if(p.replaces){list=list.filter(function(x){return x.name!==p.replaces})}list.push({name:p.name,r:r,note:r===0&&m.noteStrong?m.noteStrong:m.note,href:"/business-financing/"+p.id+"/",tab:p.tab})});
 list.forEach(function(p,i){p.i=i});
 list.sort(function(x,y){return x.r-y.r||x.i-y.i});
 var low=revMid*0.5,high=revMid*1.5;
@@ -61,10 +63,11 @@ document.getElementById("elRange").textContent=fmt(low)+" to "+fmt(high);
 var box=document.getElementById("elList");box.textContent="";
 list.forEach(function(p){
 var c=el("div","el-card"),top=el("div");
-top.appendChild(el("b","",p.name));top.appendChild(el("span","el-badge "+kind[p.r],lab[p.r]));
+var nb=el("b");if(p.href){var na=el("a","",p.name);na.href=p.href;nb.appendChild(na)}else{nb.textContent=p.name}top.appendChild(nb);top.appendChild(el("span","el-badge "+kind[p.r],lab[p.r]));
 c.appendChild(top);c.appendChild(el("p","",p.note));box.appendChild(c);
 });
-var tip=fin===3?"Several open cash advances can limit new offers. Combining them into one payment is often the first step.":credit<620&&a.credit!==5?"Revenue based options look at your sales more than your credit, so they can still be a fit.":tib<2?"Many lenders open up more options once a business passes two years.":"";
+var credTip=credit>=700&&(rev<=1||tib<=1)&&list.some(function(x){return x.href&&x.r===0&&(x.tab==="cards"||/startup/.test(x.href))})?"With strong personal credit, startup funding and business credit cards can be options even before revenue builds.":"";
+var tip=credTip?credTip:fin===3?"Several open cash advances can limit new offers. Combining them into one payment is often the first step.":credit<620&&a.credit!==5?"Revenue based options look at your sales more than your credit, so they can still be a fit.":tib<2?"Many lenders open up more options once a business passes two years.":"";
 var tp=document.getElementById("elTip");tp.hidden=!tip;tp.textContent="";
 if(tip){tp.appendChild(el("b","","Tip: "));tp.appendChild(document.createTextNode(tip))}
 var qs=Q.map(function(q){return q+"="+encodeURIComponent(labels(q)[a[q]])}).join("&");
