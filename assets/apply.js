@@ -24,7 +24,7 @@ fmt("dob",function(s){var d=digits(s).slice(0,8);return d.length>4?d.slice(0,2)+
 ["zip","hzip","pct"].forEach(function(id){fmt(id,function(s){return digits(s)})});
 ["st","hst"].forEach(function(id){fmt(id,function(s){return s.replace(/[^a-z]/gi,"").toUpperCase().slice(0,2)})});
 ["rev","amt","bal"].forEach(function(id){$(id).addEventListener("blur",function(){this.value=money(this.value)})});
-$("idlater").addEventListener("change",function(){var on=this.checked;["dob","ssn"].forEach(function(id){var e=$(id);e.disabled=on;if(on){e.value="";e.classList.remove("bad")}})});$("adv").addEventListener("change",function(){$("balWrap").hidden=!this.value||this.value==="None"});$("how").addEventListener("change",function(){$("whoWrap").hidden=this.value!=="Referred by someone"});
+$("adv").addEventListener("change",function(){$("balWrap").hidden=!this.value||this.value==="None"});$("how").addEventListener("change",function(){$("whoWrap").hidden=this.value!=="Referred by someone"});
 
 var STATES={alabama:"AL",alaska:"AK",arizona:"AZ",arkansas:"AR",california:"CA",colorado:"CO",connecticut:"CT",delaware:"DE",florida:"FL",georgia:"GA",hawaii:"HI",idaho:"ID",illinois:"IL",indiana:"IN",iowa:"IA",kansas:"KS",kentucky:"KY",louisiana:"LA",maine:"ME",maryland:"MD",massachusetts:"MA",michigan:"MI",minnesota:"MN",mississippi:"MS",missouri:"MO",montana:"MT",nebraska:"NE",nevada:"NV","new hampshire":"NH","new jersey":"NJ","new mexico":"NM","new york":"NY","north carolina":"NC","north dakota":"ND",ohio:"OH",oklahoma:"OK",oregon:"OR",pennsylvania:"PA","rhode island":"RI","south carolina":"SC","south dakota":"SD",tennessee:"TN",texas:"TX",utah:"UT",vermont:"VT",virginia:"VA",washington:"WA","west virginia":"WV",wisconsin:"WI",wyoming:"WY","district of columbia":"DC"};
 try{var q=new URLSearchParams(location.search);[["biz","biz"],["name","own"],["email","oemail"],["phone","ophone"],["state","st"]].forEach(function(p){var x=q.get(p[0]);if(x&&$(p[1]))$(p[1]).value=x.slice(0,120)});["amt","rev"].forEach(function(k){var x=q.get(k);if(x&&/\d/.test(x)&&!/[–-]/.test(x))$(k).value=money(x)});var sq=(q.get("state")||"").trim();$("st").value=STATES[sq.toLowerCase()]||(/^[a-z]{2}$/i.test(sq)?sq.toUpperCase():"")}catch(e){}
@@ -32,7 +32,7 @@ try{var q=new URLSearchParams(location.search);[["biz","biz"],["name","own"],["e
 var REQ=[["biz","ein","entity","industry","start","addr","city","st","zip","bphone","rev","amt","use","adv"],["own","ttl","pct","oemail","ophone","haddr","hcity","hst","hzip","dob","ssn","credit"]];
 function check(s){
   var bad=[];
-  if(s<2)REQ[s].forEach(function(id){if(s===1&&$("idlater").checked&&(id==="dob"||id==="ssn"))return;var e=$(id);e.classList.remove("bad");if(!v(id)){bad.push(id);e.classList.add("bad")}});
+  if(s<2)REQ[s].forEach(function(id){var e=$(id);e.classList.remove("bad");if(!v(id)){bad.push(id);e.classList.add("bad")}});
   if(s===0){if(v("ein")&&digits(v("ein")).length!==9)bad.push("ein");if(v("start")&&!/^(0[1-9]|1[0-2])\/(19|20)\d\d$/.test(v("start")))bad.push("start");if(v("zip")&&v("zip").length!==5)bad.push("zip")}
   if(s===1){if(v("ssn")&&digits(v("ssn")).length!==9)bad.push("ssn");if(v("dob")&&!/^(0[1-9]|1[0-2])\/(0[1-9]|[12]\d|3[01])\/(19|20)\d\d$/.test(v("dob")))bad.push("dob");if(v("oemail")&&!/^\S+@\S+\.\S+$/.test(v("oemail")))bad.push("oemail");var p=parseInt(v("pct"),10);if(v("pct")&&(!(p>0)||p>100))bad.push("pct")}
   bad.forEach(function(id){$(id).classList.add("bad")});
@@ -52,7 +52,7 @@ next.onclick=function(){err.textContent="";if(!check(step))return;if(step<3){ste
 
 var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 function review(){
-  var r=[["Business",v("biz")],["Amount requested",money(v("amt"))],["Monthly revenue",money(v("rev"))],["Owner",v("own")+", "+v("ttl")],["Email",v("oemail")],["Date of birth and SSN",$("idlater").checked?"Providing later":"Provided"],["Documents",files.stm.length+files.oth.length?(files.stm.length+files.oth.length)+" attached":"Emailing later"]];
+  var r=[["Business",v("biz")],["Amount requested",money(v("amt"))],["Monthly revenue",money(v("rev"))],["Owner",v("own")+", "+v("ttl")],["Email",v("oemail")],["Documents",files.stm.length+files.oth.length?(files.stm.length+files.oth.length)+" attached":"Emailing later"]];
   $("apRev").innerHTML=r.map(function(x){return"<dt>"+esc(x[0])+"</dt><dd>"+esc(x[1])+"</dd>"}).join("");
   $("sigName").textContent=v("own");if(mode==="type")typed();
 }
@@ -97,7 +97,7 @@ function sigImage(){
 }
 
 function data(){
-  return{business_name:v("biz"),dba:v("dba"),ein:v("ein"),entity_type:v("entity"),industry:v("industry"),start_date:v("start"),address:v("addr"),city:v("city"),state:v("st"),zip:v("zip"),phone:v("bphone"),website:v("web"),monthly_revenue:money(v("rev")),amount_requested:money(v("amt")),use_of_funds:v("use"),existing_advances:v("adv"),advance_balance:$("balWrap").hidden?"":money(v("bal")),owner_name:v("own"),owner_title:v("ttl"),ownership_pct:v("pct"),owner_email:v("oemail"),owner_phone:v("ophone"),home_address:v("haddr"),home_city:v("hcity"),home_state:v("hst"),home_zip:v("hzip"),dob:v("dob"),ssn_last4:digits(v("ssn")).slice(-4),credit_range:v("credit"),referral_source:v("how"),referred_by:$("whoWrap").hidden?"":v("refby"),signature_method:mode,statements_later:$("later").checked,id_later:$("idlater").checked,file_count:files.stm.length+files.oth.length,user_agent:navigator.userAgent.slice(0,300),consent_text:AUTH.join("\n\n")};
+  return{business_name:v("biz"),dba:v("dba"),ein:v("ein"),entity_type:v("entity"),industry:v("industry"),start_date:v("start"),address:v("addr"),city:v("city"),state:v("st"),zip:v("zip"),phone:v("bphone"),website:v("web"),monthly_revenue:money(v("rev")),amount_requested:money(v("amt")),use_of_funds:v("use"),existing_advances:v("adv"),advance_balance:$("balWrap").hidden?"":money(v("bal")),owner_name:v("own"),owner_title:v("ttl"),ownership_pct:v("pct"),owner_email:v("oemail"),owner_phone:v("ophone"),home_address:v("haddr"),home_city:v("hcity"),home_state:v("hst"),home_zip:v("hzip"),dob:v("dob"),ssn_last4:digits(v("ssn")).slice(-4),credit_range:v("credit"),referral_source:v("how"),referred_by:$("whoWrap").hidden?"":v("refby"),signature_method:mode,statements_later:$("later").checked,file_count:files.stm.length+files.oth.length,user_agent:navigator.userAgent.slice(0,300),consent_text:AUTH.join("\n\n")};
 }
 
 function stamp(iso){var d=new Date(iso);return d.toLocaleString("en-US",{timeZone:"America/Phoenix",year:"numeric",month:"long",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"})}
@@ -131,7 +131,7 @@ function makePdf(d,meta,sig,docs){
   sec("Business information");
   grid([["Business legal name",d.business_name],["DBA",d.dba],["EIN",d.ein],["Business type",d.entity_type],["Industry",d.industry],["Business start date",d.start_date],["Business address",d.address+", "+d.city+", "+d.state+" "+d.zip],["Business phone",d.phone],["Website",d.website],["Average monthly revenue",d.monthly_revenue],["Amount requested",d.amount_requested],["Use of funds",d.use_of_funds],["Current advances or loans",d.existing_advances],["Balance owed",d.advance_balance],["How they heard about us",d.referral_source?d.referral_source+(d.referred_by?": "+d.referred_by:""):"Not given"]]);
   sec("Owner information");
-  grid([["Owner full legal name",d.owner_name],["Title",d.owner_title],["Ownership",d.ownership_pct+"%"],["Date of birth",d.dob||"To be provided"],["Social Security number",meta.ssn||"To be provided"],["Estimated credit score",d.credit_range],["Email",d.owner_email],["Mobile phone",d.owner_phone],["Home address",d.home_address+", "+d.home_city+", "+d.home_state+" "+d.home_zip]]);
+  grid([["Owner full legal name",d.owner_name],["Title",d.owner_title],["Ownership",d.ownership_pct+"%"],["Date of birth",d.dob],["Social Security number",meta.ssn],["Estimated credit score",d.credit_range],["Email",d.owner_email],["Mobile phone",d.owner_phone],["Home address",d.home_address+", "+d.home_city+", "+d.home_state+" "+d.home_zip]]);
   sec("Documents");
   doc.setFont("helvetica","normal");doc.setFontSize(9.5);c(INK,"setTextColor");
   var dl=docs.length?docs.map(function(n){return"- "+n}):["No documents uploaded. Bank statements to follow by email."];
@@ -155,7 +155,7 @@ function makePdf(d,meta,sig,docs){
 
 function safe(n){return String(n).replace(/[^A-Za-z0-9._-]+/g,"_").slice(-80)}
 function notify(d,meta,docs){
-  try{return fetch(NOTIFY,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Signed application "+meta.app_no+": "+d.business_name,application:meta.app_no,business:d.business_name,amount:d.amount_requested,monthlyRevenue:d.monthly_revenue,useOfFunds:d.use_of_funds,owner:d.owner_name,email:d.owner_email,phone:d.owner_phone,state:d.state,documents:docs.length+" uploaded"+(d.statements_later?", statements to follow by email":"")+(d.id_later?", date of birth and SSN to follow":""),signedPdf:"Supabase Storage, applications/"+meta.id+"/"})}).catch(function(){})}catch(e){return Promise.resolve()}
+  try{return fetch(NOTIFY,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Signed application "+meta.app_no+": "+d.business_name,application:meta.app_no,business:d.business_name,amount:d.amount_requested,monthlyRevenue:d.monthly_revenue,useOfFunds:d.use_of_funds,owner:d.owner_name,email:d.owner_email,phone:d.owner_phone,state:d.state,documents:docs.length+" uploaded"+(d.statements_later?", statements to follow by email":""),signedPdf:"Supabase Storage, applications/"+meta.id+"/"})}).catch(function(){})}catch(e){return Promise.resolve()}
 }
 
 var MAILER="https://script.google.com/macros/s/AKfycby8u52ORyqaUhh5fi0kYSFHKHd38sYpSkRBwB60kg_Jiag5SveHWh6i9ce3dr0yY9bq/exec";function b64(blob){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(fr.result)};fr.onerror=j;fr.readAsDataURL(blob)})}async function sendMail(d,meta,docs,blob){try{var u=await b64(blob);await fetch(MAILER,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({id:meta.id,pdf:u})})}catch(e){return notify(d,meta,docs)}}

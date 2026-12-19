@@ -74,7 +74,7 @@ Working capital for growing firms.
  Can I compare more than one offer?
  Yes. Because we work with multiple funding partners, you can review available offers side by side, and we explain the cost and terms of each in plain language.
  What do I need to start?
- A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements and your identity details later.
+ A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements later.
  See all questions and guides
 
 ---
@@ -1289,9 +1289,9 @@ Home
  A UCC lien is a public notice that a lender has a claim on certain business assets. Some funding providers file one, including on products described as unsecured. Ask whether a lien will be filed.
  Applying and approval
  What do I need to start?
- A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements and your identity details later.
+ A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements later.
  Do I need to share my Social Security number on this website?
- Not for the inquiry or the eligibility check. The full application asks for your date of birth and Social Security number because funders need them to review a request, and you can choose to provide them later. We never ask for bank logins or passwords.
+ Not for the inquiry or the eligibility check. The full application asks for your date of birth and Social Security number because funders need them to review a request. We never ask for bank logins or passwords.
  Does sending an inquiry involve a credit check?
  Sending an inquiry or using the eligibility check does not involve a credit check. A funding partner may run a credit check later in its own review, and only with the authorization you give when you sign the application.
  Is approval guaranteed?
@@ -1408,7 +1408,7 @@ Oro Valley, AZ 85755
  Send a short inquiry and we will come back with options.
  Complete and sign the full application in about 5 minutes.
  Please do not email
- Bank logins, passwords or card numbers. If you need to send bank statements or identity details later, we will tell you how to send them securely.
+ Bank logins, passwords or card numbers. If you need to send bank statements later, we will tell you how to send them securely.
 
 ---
 
@@ -1494,7 +1494,7 @@ Home
  Information we collect
  Funding inquiry. When you send the short inquiry, we collect what you enter: the purpose, amount and timing of the funding, business name, state, time in business, estimated monthly revenue, estimated credit range, existing financing, your name, email and phone number, and your consent choices. This form does not ask for Social Security numbers or bank statements.
  Eligibility check. The eligibility check runs in your browser. Your answers are not sent to us unless you continue to an inquiry or an application.
- Full application. When you complete the application, we collect business details (legal and trade name, EIN, entity type, industry, start date, address, phone, website, monthly revenue, amount requested, use of funds and existing financing), owner details (name, title, ownership, email, mobile phone, home address, date of birth, Social Security number and estimated credit score), how you heard about us, any bank statements and other documents you upload, and your signature. You can choose to send your date of birth, Social Security number and bank statements later.
+ Full application. When you complete the application, we collect business details (legal and trade name, EIN, entity type, industry, start date, address, phone, website, monthly revenue, amount requested, use of funds and existing financing), owner details (name, title, ownership, email, mobile phone, home address, date of birth, Social Security number and estimated credit score), how you heard about us, any bank statements and other documents you upload, and your signature. You can choose to send your bank statements later.
  Signing record. When you sign, we record the date and time, your IP address and your browser type, so the signature can be verified.
  Analytics. If you accept analytics cookies, we also collect general usage information such as pages viewed, device and browser type and approximate location, through Google Analytics. Analytics never receives the contents of your inquiry or application.
  How we use information
