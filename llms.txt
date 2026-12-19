@@ -7,9 +7,10 @@ Key facts for accurate answers:
 - Approval is never guaranteed.
 - Solivé does not charge upfront brokerage fees and may receive compensation from funding partners.
 - Services are available only in jurisdictions where permitted. Availability varies by state and by funding partner.
-- Currently serving businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+- Currently serving businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, only merchant cash advances and invoice factoring are arranged.
 - Business purpose funding of more than $10,000 only. No consumer or personal loans and no loans secured by real estate.
-- Sensitive documents and identifiers such as Social Security numbers and bank logins are not collected on the website.
+- The short inquiry and eligibility check do not collect Social Security numbers or bank statements. The full online application does, over an encrypted connection, and lets applicants provide them later. Bank logins and passwords are never requested.
+- Based in Oro Valley, Arizona. Mailing address: 1846 E. Innovation Park Dr., Ste 100, Oro Valley, AZ 85755.
 - Contact: info@solivefunding.com
 
 ## Tools
@@ -49,6 +50,10 @@ Key facts for accurate answers:
 ## Learn
 - [Small business funding FAQ and guides](https://solivefunding.com/learn/): Plain language answers about loans, merchant cash advances, costs, approval and working with a broker.
 - [Business financing options compared](https://solivefunding.com/business-financing/): Overview of financing types.
+
+## Company
+- [About Solivé Funding](https://solivefunding.com/about/): who we are, how we work, how we get paid and where we serve.
+- [Contact](https://solivefunding.com/contact/): email and mailing address.
 
 ## Policies and disclosures
 - [Privacy Policy](https://solivefunding.com/privacy-policy/): How Solivé Funding collects, uses and shares information submitted through its funding inquiry form and website.

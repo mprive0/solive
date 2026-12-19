@@ -1,6 +1,6 @@
 # Solivé Funding: full site text
 
-> Plain text of every public page on https://solivefunding.com, for AI assistants and search tools. Generated 2026-12-13. The short index is at https://solivefunding.com/llms.txt
+> Plain text of every public page on https://solivefunding.com, for AI assistants and search tools. Generated 2026-12-18. The short index is at https://solivefunding.com/llms.txt
 
 ## Small Business Funding Broker | Solivé Funding
 URL: https://solivefunding.com/
@@ -18,7 +18,7 @@ Independent funding brokerage
  Small Business Loans Unsecured Business Loans Working Capital Financing Business Lines of Credit Merchant Cash Advances Equipment Financing Equipment Leasing Invoice Factoring Purchase Order Financing Inventory Financing Revenue Based Financing Business Acquisition Financing 
  Compare all financing options 
  Credit cards
- Compare business and personal cards by annual fee, rewards, cash back and introductory APR. You apply on the issuer or partner page.
+ Compare business cards by annual fee, rewards, cash back and introductory APR. You apply on the issuer or partner page.
  Merchant services
  Card processing, merchant accounts and business bank account referrals through approved partners.
  Industries we serve
@@ -30,7 +30,7 @@ Inventory, build outs and seasonal gaps.
  Professional Services
 Working capital for growing firms.
  Construction Healthcare and Medical Dental Practices Restaurants Transportation and Trucking Retail Manufacturing Hospitality E-commerce Automotive Professional Services Beauty and Wellness Technology Franchise Businesses Wholesale and Distribution 
- Construction: Cash flow for payroll, equipment and projects. Learn more 
+ Construction: Cash flow for payroll, equipment and projects. Construction funding guide 
  How it works
  Four steps to a decision
  01 Submit a funding inquiry.
@@ -40,9 +40,9 @@ Working capital for growing firms.
  Approval and final terms are determined by the funding provider.
  Credit cards and merchant services
  Coming soon
- The right business or personal card can ease cash flow and earn rewards on everyday spending. A good merchant account lets you accept payments with fewer fees and faster deposits. We will guide you to options that fit how your business runs.
+ The right business card can ease cash flow and earn rewards on everyday spending. A good merchant account lets you accept payments with fewer fees and faster deposits. We will guide you to options that fit how your business runs.
  Start with a conversation.
- Tell us a little. We will come back with options, in plain language. Sensitive documents are only collected through your funding partner's secure portal.
+ Tell us a little. We will come back with options, in plain language. Sensitive documents are collected only through our encrypted application or a funding partner's secure portal.
  Funding inquiry
  Tell us what you need
  Not sure yet? Check your eligibility in 60 seconds 
@@ -64,7 +64,7 @@ Working capital for growing firms.
  I agree to the Privacy Policy and authorize Solivé to share my information with selected financing partners. 
  Optional: send me marketing messages. 
  Back Continue 
- Please do not enter Social Security numbers, bank statements or banking logins here. Funding partners collect those through their own secure portals.
+ This short inquiry does not ask for Social Security numbers, bank statements or banking logins. If you continue to the full application, your statements and identity details are sent over an encrypted connection and kept in private storage.
  Thank you. Your inquiry is in.
  Frequently asked questions
  What can I use business funding for?
@@ -74,7 +74,7 @@ Working capital for growing firms.
  Can I compare more than one offer?
  Yes. Because we work with multiple funding partners, you can review available offers side by side, and we explain the cost and terms of each in plain language.
  What do I need to start?
- A short inquiry with your funding need, business details and contact information. Documents are collected later through your funding partner&#x27;s secure portal.
+ A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements and your identity details later.
  See all questions and guides
 
 ---
@@ -91,7 +91,7 @@ Home / Funding eligibility check
  About 60 seconds
  No obligation
  1 What is the funding for? 
- Working capital Equipment Inventory Expansion Cash flow gap 
+ Working capital Equipment Inventory Expansion Cash flow gap Waiting on unpaid invoices 
  2 How much do you need? 
  $10K to $25K $25K to $100K $100K to $250K $250K+ 
  3 How long have you been in business? 
@@ -136,7 +136,7 @@ Home
  Solivé Funding
  Business financing options
  Compare the main types of small business financing in plain language. Solivé Funding is a broker, so we help you explore options from third party funding partners.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Choose a financing type
  Small Business Loans A small business loan gives you a lump sum up front that you repay on a schedule, with interest and fees, over a set term. Unsecured Business Loans An unsecured business loan is funding that is not tied to a specific asset such as a building or vehicle. Working Capital Financing Working capital financing is short term funding used for the everyday costs of running a business, such as payroll, rent, inventory and supplier payments. Business Lines of Credit A business line of credit gives you access to a set credit limit that you can draw from as needed. Merchant Cash Advances A merchant cash advance, often called an MCA, provides funds in exchange for a portion of your future sales or receivables. Equipment Financing Equipment financing is a loan used to buy equipment such as vehicles, machinery, kitchen gear or medical devices. Equipment Leasing Equipment leasing lets a business use equipment for a set period in exchange for regular payments, without buying it outright. Invoice Factoring Invoice factoring lets a business sell its unpaid customer invoices to a factoring company at a discount. Purchase Order Financing Purchase order financing helps a business pay its suppliers so it can fulfill a confirmed customer order. Inventory Financing Inventory financing is a loan or line of credit that helps a business buy stock, with the inventory often serving as collateral. Revenue Based Financing Revenue based financing provides funds that you repay as a percentage of your revenue until a set total is repaid. Business Acquisition Financing Business acquisition financing helps you buy an existing business or franchise. 
  How to choose
@@ -160,7 +160,7 @@ Home
  Business financing
  Business acquisition financing
  Business acquisition financing helps you buy an existing business or franchise. Funding can come from term loans, SBA programs, seller financing or a mix, and the process is usually more detailed than smaller working capital products.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You identify a business to buy and agree on price terms.
  A funding partner reviews the target business, its financials and your experience.
@@ -190,7 +190,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -204,7 +204,7 @@ Home
  Business financing
  Business lines of credit
  A business line of credit gives you access to a set credit limit that you can draw from as needed. You generally pay interest on the amount you use, and as you repay, the available credit may be restored.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner approves a credit limit based on your business profile.
  You draw funds when you need them, up to the limit.
@@ -234,7 +234,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -248,7 +248,7 @@ Home
  Business financing
  Equipment financing
  Equipment financing is a loan used to buy equipment such as vehicles, machinery, kitchen gear or medical devices. The equipment itself often serves as collateral, and you own it as you repay the financing.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You identify the equipment and get a quote from the seller.
  A funding partner reviews your business and the equipment being purchased.
@@ -278,7 +278,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -292,7 +292,7 @@ Home
  Business financing
  Equipment leasing
  Equipment leasing lets a business use equipment for a set period in exchange for regular payments, without buying it outright. At the end of the lease you may be able to return, renew or purchase the equipment, depending on the contract.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You select the equipment you want to use.
  A funding partner reviews your business and structures lease payments.
@@ -322,7 +322,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -336,7 +336,7 @@ Home
  Business financing
  Inventory financing
  Inventory financing is a loan or line of credit that helps a business buy stock, with the inventory often serving as collateral. It can smooth out the gap between paying suppliers and selling products.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You estimate the inventory you need and its cost.
  A funding partner reviews your business and the inventory involved.
@@ -366,7 +366,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -380,7 +380,7 @@ Home
  Business financing
  Invoice factoring
  Invoice factoring lets a business sell its unpaid customer invoices to a factoring company at a discount. You typically receive a portion of the invoice value up front, and the rest, less the factor&#x27;s fee, once your customer pays.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You submit invoices owed to you by business customers.
  The factor advances a percentage of the invoice value.
@@ -410,7 +410,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -424,7 +424,7 @@ Home
  Business financing
  Merchant cash advances
  A merchant cash advance, often called an MCA, provides funds in exchange for a portion of your future sales or receivables. Instead of an interest rate, the cost is usually shown as a factor rate, and repayment is often taken in small daily or weekly amounts or as a percentage of sales.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner reviews your recent sales or deposits.
  If you accept an offer, you receive a lump sum and agree to repay a larger fixed amount.
@@ -454,7 +454,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -468,7 +468,7 @@ Home
  Business financing
  Purchase order financing
  Purchase order financing helps a business pay its suppliers so it can fulfill a confirmed customer order. Funds are used to buy the goods, and the financing is repaid when the customer pays for the order.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You receive a purchase order from a customer.
  A funding partner evaluates the order, the customer and your supplier.
@@ -498,7 +498,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -512,7 +512,7 @@ Home
  Business financing
  Revenue based financing
  Revenue based financing provides funds that you repay as a percentage of your revenue until a set total is repaid. Because payments move with your sales, they can be lighter in slower periods and heavier when sales are strong.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  A funding partner reviews your revenue history.
  You receive funds and agree to repay a fixed total amount.
@@ -542,7 +542,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -556,7 +556,7 @@ Home
  Business financing
  Small business loans
  A small business loan gives you a lump sum up front that you repay on a schedule, with interest and fees, over a set term. Solivé Funding is a broker, so we help you explore loan options from third party funding partners instead of lending the money ourselves.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You choose an amount and a purpose, such as equipment, expansion or working capital.
  A funding partner reviews your business details and decides whether to make an offer.
@@ -586,7 +586,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -600,7 +600,7 @@ Home
  Business financing
  Unsecured business loans
  An unsecured business loan is funding that is not tied to a specific asset such as a building or vehicle. Because the lender takes on more risk, terms can differ from secured financing, so it helps to compare offers closely.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You share your funding need and business details in a short inquiry.
  A funding partner evaluates your revenue, credit and time in business.
@@ -630,7 +630,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -644,7 +644,7 @@ Home
  Business financing
  Working capital financing
  Working capital financing is short term funding used for the everyday costs of running a business, such as payroll, rent, inventory and supplier payments. It can come in different forms, including term loans, lines of credit and merchant cash advances.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming.
  How it works
  You describe what the funds are for and how much you need.
  We explore options across funding partners that offer working capital products.
@@ -674,7 +674,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -687,7 +687,7 @@ Home
  Solivé Funding
  Funding for your industry
  Different businesses have different cash flow. See how financing options line up with the way your industry earns and spends.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Industries we help
  Construction Cash flow for payroll, equipment and projects. Healthcare and Medical Practice growth, equipment and working capital. Dental Practices Chairs, imaging equipment and practice acquisition. Restaurants Kitchen equipment, inventory and seasonal cash flow. Transportation and Trucking Trucks, fuel and the gap between delivery and payment. Retail Inventory ahead of busy seasons and new locations. Manufacturing Machinery, materials and larger purchase orders. Hospitality Renovations, seasonal staffing and guest experience upgrades. E-commerce Inventory, ad spend and fulfillment. Automotive Shop equipment, parts inventory and expansion. Professional Services Working capital for growing firms. Beauty and Wellness Build outs, equipment and new locations. Technology Hiring, product launches and runway. Franchise Businesses Franchise fees, build out and equipment. Wholesale and Distribution Inventory, purchase orders and invoice factoring. 
  Important information. Solivé is an independent brokerage, not a direct lender. Rates, fees and terms are set by the funding provider, and approval is not guaranteed. We do not charge upfront brokerage fees. Examples are for illustration only. See our Financing Disclosures and State Availability .
@@ -708,7 +708,7 @@ Home
  Industries
  Automotive business funding
  Automotive businesses invest in shop equipment, parts and space. Funding can help you add bays, upgrade tools or keep parts in stock.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Shop equipment
  Lifts, diagnostic tools and alignment machines can be financed or leased.
@@ -731,7 +731,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -745,7 +745,7 @@ Home
  Industries
  Beauty and wellness business funding
  Salons, spas and wellness studios invest in comfortable spaces, equipment and skilled staff. Funding can help with a build out, new tools or the early months at a new location.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Build outs and renovations
  Chairs, treatment rooms and finishes are significant costs.
@@ -768,7 +768,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -782,7 +782,7 @@ Home
  Industries
  Construction business funding
  Construction businesses often pay for labor, materials and equipment long before a project pays out. Funding can help bridge those gaps, and the right product depends on how and when your customers pay.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Payroll and materials before payment
  Projects may pay on draws or after milestones, while crews and suppliers need to be paid on schedule. Working capital products and lines of credit are often explored for this gap.
@@ -805,7 +805,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -819,7 +819,7 @@ Home
  Industries
  Dental practice funding
  Dental practices rely on specialized equipment and well equipped operatories. Funding can help you outfit a new office, upgrade technology or buy an existing practice.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Chairs, imaging and technology
  Digital imaging, chairs and sterilization equipment add up. Equipment financing and leasing offer different ways to pay.
@@ -842,7 +842,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -856,7 +856,7 @@ Home
  Industries
  E-commerce business funding
  Online sellers spend on inventory, advertising and fulfillment before sales arrive. Funding can help you stock products and grow while keeping cash moving.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Inventory for peak periods
  Buying ahead means paying suppliers early. Inventory financing and purchase order financing are options.
@@ -879,7 +879,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -893,7 +893,7 @@ Home
  Industries
  Franchise business funding
  Franchise owners pay franchise fees, build out costs and equipment before opening, and may add locations over time. Funding can support each stage.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Franchise fees and startup costs
  Initial fees and setup costs come due early.
@@ -916,7 +916,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -930,7 +930,7 @@ Home
  Industries
  Healthcare and medical practice funding
  Healthcare practices invest in equipment, space and staff, and may wait on insurance reimbursements. Funding can support growth or smooth out timing, depending on the product.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Medical equipment
  Diagnostic and treatment equipment can be expensive. Equipment financing or leasing can spread the cost.
@@ -953,7 +953,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -967,7 +967,7 @@ Home
  Industries
  Hospitality business funding
  Hospitality businesses balance seasonal demand with fixed costs, and guests expect well kept spaces. Funding can support renovations, staffing and slower months.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Renovations and upgrades
  Rooms, common areas and amenities need regular investment. Term loans or equipment financing can help.
@@ -990,7 +990,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1004,7 +1004,7 @@ Home
  Industries
  Manufacturing business funding
  Manufacturers invest in machinery and raw materials, and often wait on customers after production. Funding can cover equipment, large orders or the timing gap before payment.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Machinery and tooling
  Equipment financing or leasing can spread the cost of production equipment.
@@ -1027,7 +1027,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1041,7 +1041,7 @@ Home
  Industries
  Professional services funding
  Professional services firms often pay staff and overhead before clients pay invoices. Funding can cover that timing gap or support hiring and growth.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Waiting on client payments
  Invoice factoring or a line of credit can help cover payroll while invoices are outstanding.
@@ -1064,7 +1064,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1078,7 +1078,7 @@ Home
  Industries
  Restaurant business funding
  Restaurants face steady costs for food, staff and rent, with sales that can rise and fall by season. Funding can help with equipment, renovations or slower periods.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Kitchen equipment and build outs
  Ovens, refrigeration and dining room upgrades are significant costs. Equipment financing and term loans are common starting points.
@@ -1101,7 +1101,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1115,7 +1115,7 @@ Home
  Industries
  Retail business funding
  Retailers buy inventory before they sell it, and demand often peaks around certain seasons. Funding can help you stock up, open a new store or cover slow periods.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Stocking for busy seasons
  Buying ahead takes cash. Inventory financing or a line of credit can help you prepare.
@@ -1138,7 +1138,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1152,7 +1152,7 @@ Home
  Industries
  Technology business funding
  Technology companies spend on talent, tools and launches, and revenue can be uneven. Funding can extend runway or support growth without giving up ownership.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Hiring and product launches
  Payroll and development costs come before revenue grows.
@@ -1175,7 +1175,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1189,7 +1189,7 @@ Home
  Industries
  Trucking and transportation funding
  Trucking and transportation businesses pay for fuel, drivers, insurance and maintenance up front, then wait to be paid for deliveries. Funding can cover vehicles or the wait for customer payments.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Trucks and trailers
  Vehicles are major purchases. Equipment financing or leasing spreads the cost over time.
@@ -1212,7 +1212,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1226,7 +1226,7 @@ Home
  Industries
  Wholesale and distribution funding
  Wholesalers and distributors buy goods in volume, hold stock and often wait to be paid. Funding can cover inventory, orders and payment timing.
- Available to businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming.
+ Available to businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, merchant cash advances and invoice factoring only.
  Common funding needs
  Buying inventory in volume
  Inventory financing or a line of credit can support larger purchases.
@@ -1249,7 +1249,7 @@ Home
  Last updated December 11, 2026.
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
- Start your inquiry
+ Start your inquiry Or check your eligibility in 60 seconds, with no credit check
 
 ---
 
@@ -1289,11 +1289,11 @@ Home
  A UCC lien is a public notice that a lender has a claim on certain business assets. Some funding providers file one, including on products described as unsecured. Ask whether a lien will be filed.
  Applying and approval
  What do I need to start?
- A short inquiry with your funding need, business details and contact information. Documents are collected later through your funding partner&#x27;s secure portal.
- Do I need to share my Social Security number or bank logins on this website?
- No. Please do not enter Social Security numbers, bank statements or banking logins on our form. Funding partners collect sensitive information through their own secure portals.
+ A short inquiry with your funding need, business details and contact information. When you are ready, the full application takes about 5 minutes. It asks for business and owner details and your recent bank statements, and you can send the statements and your identity details later.
+ Do I need to share my Social Security number on this website?
+ Not for the inquiry or the eligibility check. The full application asks for your date of birth and Social Security number because funders need them to review a request, and you can choose to provide them later. We never ask for bank logins or passwords.
  Does sending an inquiry involve a credit check?
- Sending an inquiry through our form does not involve a credit check, since we do not collect a Social Security number. A funding partner may run a credit check later in its own process, and we will not do so without your authorization.
+ Sending an inquiry or using the eligibility check does not involve a credit check. A funding partner may run a credit check later in its own review, and only with the authorization you give when you sign the application.
  Is approval guaranteed?
  No. Approval, amounts and terms are decided by the funding provider based on its own criteria.
  Can I compare more than one offer?
@@ -1304,7 +1304,7 @@ Home
  How does Solivé Funding get paid?
  We may receive compensation from our funding partners when a financing is completed. We do not charge upfront brokerage fees. Our compensation can vary by partner.
  Where is Solivé Funding available?
- We currently work with businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming, for business funding of more than $10,000. Funding partners also decide eligibility by state. See our state availability page for details.
+ We currently work with businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming, for business funding of more than $10,000. In California, we arrange merchant cash advances and invoice factoring only. Funding partners also decide eligibility by state. See our state availability page for details.
  Keep reading
  Merchant cash advances How they work and what to compare. Business lines of credit Draw as needed, pay on what you use. Financing disclosures Important information about costs and approval. 
  Important information. Solivé is an independent brokerage, not a direct lender. Rates, fees and terms are set by the funding provider, and approval is not guaranteed. We do not charge upfront brokerage fees. Examples are for illustration only. See our Financing Disclosures and State Availability .
@@ -1312,6 +1312,36 @@ Home
  Ready to compare your options?
  Tell us what you need. We will come back with options in plain language, and you decide what to do next.
  Start your inquiry
+
+---
+
+## About Solivé Funding | Solivé Funding
+URL: https://solivefunding.com/about/
+Summary: Solivé Funding is an independent business funding brokerage in Oro Valley, Arizona. How we work, how we get paid and where we serve.
+
+Home 
+ About
+ Solivé Funding
+ About Solivé Funding
+ Solivé Funding is an independent business funding brokerage based in Oro Valley, Arizona. We help small and midsize business owners compare financing from a network of funding partners, and we explain every offer in plain language before you decide.
+ What we do
+ We arrange business purpose funding of more than $10,000, including working capital, merchant cash advances, equipment financing and leasing, lines of credit, invoice factoring and more. We do not arrange consumer or personal loans, or loans secured by real estate.
+ How we work
+ You send a short inquiry or the full application.
+ We review your request and send it to the funding partners that fit it, each one separately.
+ We walk you through any offers, including the total cost and the payment schedule.
+ You decide. The funding partner makes the approval decision and sets the final terms.
+ How we get paid
+ Funding partners pay us when a deal they approve is funded. You never pay us an upfront fee to apply or to see offers. Our Affiliate Compensation Disclosure explains this in more detail.
+ What we will never do
+ Charge you an upfront fee.
+ Promise approval, an amount or a speed.
+ Ask for your bank logins or passwords.
+ Send your application to a funder without your authorization.
+ Where we work
+ We currently work with businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, we arrange merchant cash advances and invoice factoring only. See State Availability for details.
+ Get in touch
+ Check your options with our 60 second eligibility check , apply online , or email info@solivefunding.com .
 
 ---
 
@@ -1355,6 +1385,30 @@ Home
  Compensation may influence which providers we work with, and we may not be able to show every option available in the market. Review each offer on its own terms and compare costs before you decide. If an offer includes a fee that is shared with us, the provider should disclose it according to applicable law.
  Questions
  Ask us anything about how we are compensated at info@solivefunding.com .
+
+---
+
+## Contact Solivé Funding | Solivé Funding
+URL: https://solivefunding.com/contact/
+Summary: Email Solivé Funding, find our mailing address, or start your business funding inquiry online.
+
+Home 
+ Contact
+ Solivé Funding
+ Contact us
+ The fastest way to reach Solivé Funding is by email. Include your business name, your state and what the funding is for, and we will reply by email.
+ Email
+ info@solivefunding.com 
+ Mailing address
+ Solivé Funding
+1846 E. Innovation Park Dr., Ste 100
+Oro Valley, AZ 85755
+ Start online
+ Check your eligibility in 60 seconds , with no credit check.
+ Send a short inquiry and we will come back with options.
+ Complete and sign the full application in about 5 minutes.
+ Please do not email
+ Bank logins, passwords or card numbers. If you need to send bank statements or identity details later, we will tell you how to send them securely.
 
 ---
 
@@ -1435,26 +1489,32 @@ Home
  Privacy Policy
  Solivé Funding
  Privacy Policy
- Last updated December 11, 2026.
+ Last updated December 18, 2026.
  This policy explains how Solivé Funding ("Solivé", "we", "us") handles information on solivefunding.com. Solivé is an independent financial brokerage and referral service, not a direct lender.
  Information we collect
- When you submit a funding inquiry, we collect what you enter: the purpose and amount of funding, timing, business name, state, time in business, estimated monthly revenue, your name, email and phone number, and your consent choices. We ask you not to enter Social Security numbers, bank statements or banking logins, and our form does not request them.
- If you accept analytics cookies, we also collect general usage information such as pages viewed, device and browser type and approximate location, through Google Analytics.
+ Funding inquiry. When you send the short inquiry, we collect what you enter: the purpose, amount and timing of the funding, business name, state, time in business, estimated monthly revenue, estimated credit range, existing financing, your name, email and phone number, and your consent choices. This form does not ask for Social Security numbers or bank statements.
+ Eligibility check. The eligibility check runs in your browser. Your answers are not sent to us unless you continue to an inquiry or an application.
+ Full application. When you complete the application, we collect business details (legal and trade name, EIN, entity type, industry, start date, address, phone, website, monthly revenue, amount requested, use of funds and existing financing), owner details (name, title, ownership, email, mobile phone, home address, date of birth, Social Security number and estimated credit score), how you heard about us, any bank statements and other documents you upload, and your signature. You can choose to send your date of birth, Social Security number and bank statements later.
+ Signing record. When you sign, we record the date and time, your IP address and your browser type, so the signature can be verified.
+ Analytics. If you accept analytics cookies, we also collect general usage information such as pages viewed, device and browser type and approximate location, through Google Analytics. Analytics never receives the contents of your inquiry or application.
  How we use information
- To review your inquiry and contact you about financing options.
- To share your inquiry with selected third party funding partners, only with your consent.
+ To review your request and contact you about financing options.
+ To send your application to selected funding partners, with the authorization you give when you sign. We send it to each partner separately.
+ To verify information and prevent fraud.
  To operate, secure and improve the website.
  To send marketing messages, only if you opted in, and you can opt out at any time.
+ To meet legal and recordkeeping requirements.
  Who we share it with
- With your consent we share your inquiry with funding partners so they can evaluate and respond to it. Those partners use your information under their own policies. We use service providers to receive and process form submissions and to host the website. We may disclose information if required by law or to protect our rights.
- Sensitive information
- Funding partners collect sensitive documents and identifiers through their own secure portals. We do not ask for them on this website.
+ We share your inquiry or application with the funding partners we select for your request, so they can evaluate it and respond. Those partners use your information under their own policies. We also use service providers that host the website, store application records and documents, send email and process form submissions. They may use your information only to provide those services to us. We may disclose information if required by law or to protect our rights. We do not sell your information.
+ Sensitive information and security
+ Your application and documents are sent over an encrypted connection and kept in private storage that is not publicly accessible. Our application database keeps only the last four digits of your Social Security number. The full number appears only in your signed application, which is stored privately and emailed to you and to us. We never ask for bank logins or passwords.
+ We use reasonable safeguards, but no method of transmission or storage is completely secure.
  Cookies and analytics
  Analytics cookies are used only after you accept them. See our Cookie Policy for details. We honor the Global Privacy Control signal by not loading analytics.
  Your choices
  You may ask us to access, correct or delete information you submitted, or opt out of marketing, by emailing the address below. Some information may be kept where the law requires or where needed to resolve disputes.
- Retention and security
- We keep inquiry information for as long as needed for the purposes described above or as the law requires. We use reasonable safeguards, but no method of transmission or storage is completely secure.
+ Retention
+ We keep inquiry and application information, including signed applications and documents, for as long as needed to arrange and support financing, to keep accurate business records, and as the law requires. When it is no longer needed, we delete it.
  Children
  This website is for business owners and is not directed to children.
  Changes
@@ -1472,13 +1532,17 @@ Home
  State Availability
  Solivé Funding
  State Availability
- Last updated December 12, 2026.
- We currently work with businesses in Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington and Wyoming. Services are available only in jurisdictions where permitted.
+ Last updated December 18, 2026.
+ We currently work with businesses in Arizona, California, Colorado, Florida, Georgia, Idaho, Montana, Nevada, New Mexico, Oregon, Washington and Wyoming. In California, we arrange merchant cash advances and invoice factoring only. Services are available only in jurisdictions where permitted.
  Where we work today
  Arizona
+ California (merchant cash advances and invoice factoring only)
  Colorado
+ Florida
+ Georgia
  Idaho
  Montana
+ Nevada
  New Mexico
  Oregon
  Washington
@@ -1511,7 +1575,7 @@ Home
  No guarantee of approval
  Submitting an inquiry does not guarantee an offer or funding. All financing is subject to eligibility, underwriting, approval and provider terms. Rates, fees and terms are set by the funding provider.
  Information you provide
- You agree to provide accurate information and to have authority to submit it for your business. Please do not submit Social Security numbers, bank statements or banking logins through this website.
+ You agree to provide accurate information and to have authority to submit it for your business. Never send bank logins or passwords through this website. Information you give in the full application is handled as described in our Privacy Policy.
  Compensation
  We may receive compensation from funding partners. We do not charge upfront brokerage fees. See our Affiliate Compensation Disclosure.
  Website content
