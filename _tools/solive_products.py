@@ -168,18 +168,16 @@ def _add_know(o, name):
     return True
 
 
-def activate(p, partners, reviewed, link):
+def activate(p, signed, reviewed):
     pid = p["id"]
-    if partners:
-        p["partners"] = sorted(set(p.get("partners", []) + partners))
+    p.pop("partners", None)
+    p.pop("applyUrl", None)
+    if signed:
+        p["partnerSigned"] = True
     if reviewed:
         p["complianceReviewed"] = True
-    if link:
-        if not re.match(r"^https://[^\s\"'<>]+$", link):
-            raise SystemExit("The partner link must start with https:// and have no spaces.")
-        p["applyUrl"] = link
-    if not p.get("partners"):
-        raise SystemExit(p["name"] + " stays inactive: add at least one signed partner with --partner \"Name\".")
+    if not p.get("partnerSigned"):
+        raise SystemExit(p["name"] + " stays inactive: confirm a signed partner with --partner-signed.")
     if not p.get("complianceReviewed"):
         raise SystemExit(p["name"] + " stays inactive: confirm the compliance review with --reviewed.")
     remove_everywhere(p)
@@ -188,8 +186,6 @@ def activate(p, partners, reviewed, link):
     page = rd(DRAFTS + "/" + pid + "/index.html")
     page = re.sub(r"Last updated [A-Z][a-z]+ \d{1,2}, \d{4}\.", "Last updated " + today.strftime("%B ") + str(today.day) + today.strftime(", %Y") + ".", page)
     page = page.replace('"dateModified":"DRAFT"', '"dateModified":"' + today.isoformat() + '"')
-    if p.get("applyUrl"):
-        page = page.replace('href="/#apply" data-cta="1"', 'href="' + esc(p["applyUrl"]) + '" rel="sponsored nofollow noopener" target="_blank" data-cta="1"')
     wr(LIVE + "/" + pid + "/index.html", page)
 
     hub = rd("business-financing/index.html")
@@ -260,22 +256,21 @@ def main():
     ap = argparse.ArgumentParser(description="Turn Solivé financing products on or off.")
     ap.add_argument("action", choices=["status", "activate", "deactivate"])
     ap.add_argument("product", nargs="?")
-    ap.add_argument("--partner", action="append", default=[])
+    ap.add_argument("--partner-signed", action="store_true")
     ap.add_argument("--reviewed", action="store_true")
-    ap.add_argument("--link", default="")
     a = ap.parse_args()
     if not (os.path.exists("CNAME") and os.path.exists(CONFIG)):
         raise SystemExit("Run this from the solive site folder.")
     cfg = load()
     if a.action == "status":
         for p in cfg["products"]:
-            print("%-32s %-8s partners: %-30s review: %s" % (p["id"], "ACTIVE" if p.get("active") else "off", ", ".join(p.get("partners", [])) or "none", "done" if p.get("complianceReviewed") else "pending"))
+            print("%-32s %-8s partner signed: %-4s review: %s" % (p["id"], "ACTIVE" if p.get("active") else "off", "yes" if p.get("partnerSigned") else "no", "done" if p.get("complianceReviewed") else "pending"))
         return
     if not a.product:
         raise SystemExit("Name a product. Run: status")
     p = find(cfg, a.product)
     if a.action == "activate":
-        activate(p, a.partner, a.reviewed, a.link)
+        activate(p, a.partner_signed, a.reviewed)
         msg = p["name"] + " is now live."
     else:
         deactivate(p)

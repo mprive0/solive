@@ -1,13 +1,11 @@
 {
-  "note": "Products stay off until a partner is signed and the compliance review is done. Turn one on with: python _tools/solive_products.py activate <id> --partner \"Name\" --reviewed",
+  "note": "Products stay off until a partner is signed and the compliance review is done. Turn one on with: python _tools/solive_products.py activate <id> --partner-signed --reviewed",
   "products": [
     {
       "id": "startup-business-funding",
       "name": "Startup Business Funding",
       "tab": "financing",
       "active": false,
-      "partners": [],
-      "complianceReviewed": false,
       "states": [
         "AZ",
         "CO",
@@ -56,8 +54,6 @@
       "name": "0% Introductory APR Business Funding",
       "tab": "cards",
       "active": false,
-      "partners": [],
-      "complianceReviewed": false,
       "states": [
         "AZ",
         "CO",
@@ -79,7 +75,7 @@
         "a": "Some business cards charge 0% interest for a limited intro period set by the issuer. Fees may still apply, and the standard APR applies to any balance left when the period ends. Approval and terms are set by the issuer."
       },
       "disclosureTitle": "Introductory APR card offers",
-      "disclosure": "Card offers, introductory APR periods, standard APRs, fees and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through our links. We do not charge you a fee for card referrals, and you submit every application yourself.",
+      "disclosure": "Card offers, introductory APR periods, standard APRs, fees and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through us. We do not charge you a fee for card referrals, and you submit every application yourself.",
       "match": {
         "strong": [
           {
@@ -100,8 +96,6 @@
       "name": "Business Credit Cards",
       "tab": "cards",
       "active": false,
-      "partners": [],
-      "complianceReviewed": false,
       "states": [
         "AZ",
         "CO",
@@ -123,7 +117,7 @@
         "a": "Not always. Many card issuers look mainly at the owner's personal credit and income. Issuers set their own criteria, and approval is never guaranteed."
       },
       "disclosureTitle": "Business credit cards",
-      "disclosure": "Card offers, APRs, fees, rewards and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through our links. We do not charge you a fee for card referrals.",
+      "disclosure": "Card offers, APRs, fees, rewards and credit limits are set by the card issuer and can change at any time. Review the issuer's rates, fees and terms before you apply. Approval is not guaranteed. A business card may require a personal guarantee and a credit check and may be reported to your personal credit. Solivé may receive compensation from card issuers or partners when you apply or are approved through us. We do not charge you a fee for card referrals.",
       "match": {
         "strong": [
           {
@@ -144,8 +138,6 @@
       "name": "SBA Business Loans",
       "tab": "financing",
       "active": false,
-      "partners": [],
-      "complianceReviewed": false,
       "states": [
         "AZ",
         "CO",
