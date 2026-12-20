@@ -70,8 +70,7 @@ var credTip=credit>=700&&(rev<=1||tib<=1)&&list.some(function(x){return x.href&&
 var tip=credTip?credTip:fin===3?"Several open cash advances can limit new offers. Combining them into one payment is often the first step.":credit<620&&a.credit!==5?"Revenue based options look at your sales more than your credit, so they can still be a fit.":tib<2?"Many lenders open up more options once a business passes two years.":"";
 var tp=document.getElementById("elTip");tp.hidden=!tip;tp.textContent="";
 if(tip){tp.appendChild(el("b","","Tip: "));tp.appendChild(document.createTextNode(tip))}
-var qs=Q.map(function(q){return q+"="+encodeURIComponent(labels(q)[a[q]])}).join("&");
-document.getElementById("elCta").href="/?"+qs+"#apply";
+var ap=new URLSearchParams({from:"eligibility"});var top=list.filter(function(x){return x.r===0&&x.href&&x.tab!=="cards"})[0];if(top)ap.set("product",top.href.split("/").filter(String).pop());document.getElementById("elCta").href="/apply/?"+ap.toString();
 track("eligibility_complete",{score:score});
 }
 render();
