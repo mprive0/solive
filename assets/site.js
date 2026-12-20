@@ -81,7 +81,7 @@ if(step===1&&(!val("business").trim()||!val("state").trim())){err.textContent="P
 if(step<2){step++;show();track("form_step",{form_id:"funding_inquiry",step:step+1});return}
 if(!val("name").trim()||!/^\S+@\S+\.\S+$/.test(val("email"))){err.textContent="Please enter your name and a valid email.";return}
 if(!$("#consent").checked){err.textContent="Please agree to the Privacy Policy and partner sharing to continue.";return}
-if(val("company_website")){$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent="We received your inquiry and will be in touch soon.";return}
+if(val("sxq7")){$("#form").style.display="none";$("#done").style.display="block";$("#doneMsg").textContent="We received your inquiry and will be in touch soon.";return}
 var body={need:data.need,amount:data.amount,timing:val("timing"),business:val("business"),state:val("state"),timeInBusiness:val("tib"),monthlyRevenue:val("revenue"),creditScore:val("credit"),existingFinancing:val("financing"),name:val("name"),email:val("email"),phone:val("phone"),marketingConsent:document.querySelector('[name="marketing"]').checked,consent:true};
 next.disabled=true;
 addLead({source:"inquiry",business_name:body.business,contact_name:body.name,email:body.email,phone:body.phone,state:body.state,need:body.need,amount:body.amount,timing:body.timing,time_in_business:body.timeInBusiness,monthly_revenue:body.monthlyRevenue,credit_range:body.creditScore,existing_financing:body.existingFinancing,marketing_consent:body.marketingConsent?"true":"false"});
