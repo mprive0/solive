@@ -28,7 +28,63 @@ fmt("dob",function(s){var d=digits(s).slice(0,8);return d.length>4?d.slice(0,2)+
 $("adv").addEventListener("change",function(){$("balWrap").hidden=!this.value||this.value==="None"});$("how").addEventListener("change",function(){$("whoWrap").hidden=this.value!=="Referred by someone"});
 
 var STATES={alabama:"AL",alaska:"AK",arizona:"AZ",arkansas:"AR",california:"CA",colorado:"CO",connecticut:"CT",delaware:"DE",florida:"FL",georgia:"GA",hawaii:"HI",idaho:"ID",illinois:"IL",indiana:"IN",iowa:"IA",kansas:"KS",kentucky:"KY",louisiana:"LA",maine:"ME",maryland:"MD",massachusetts:"MA",michigan:"MI",minnesota:"MN",mississippi:"MS",missouri:"MO",montana:"MT",nebraska:"NE",nevada:"NV","new hampshire":"NH","new jersey":"NJ","new mexico":"NM","new york":"NY","north carolina":"NC","north dakota":"ND",ohio:"OH",oklahoma:"OK",oregon:"OR",pennsylvania:"PA","rhode island":"RI","south carolina":"SC","south dakota":"SD",tennessee:"TN",texas:"TX",utah:"UT",vermont:"VT",virginia:"VA",washington:"WA","west virginia":"WV",wisconsin:"WI",wyoming:"WY","district of columbia":"DC"};
-try{var q=new URLSearchParams(location.search);[["biz","biz"],["name","own"],["email","oemail"],["phone","ophone"],["state","st"]].forEach(function(p){var x=q.get(p[0]);if(x&&$(p[1]))$(p[1]).value=x.slice(0,120)});["amt","rev"].forEach(function(k){var x=q.get(k);if(x&&/\d/.test(x)&&!/[–-]/.test(x))$(k).value=money(x)});var sq=(q.get("state")||"").trim();$("st").value=STATES[sq.toLowerCase()]||(/^[a-z]{2}$/i.test(sq)?sq.toUpperCase():"")}catch(e){}
+try{var q=new URLSearchParams(location.search);[["biz","biz"],["name","own"],["email","oemail"],["phone","ophone"],["state","st"]].forEach(function(p){var x=q.get(p[0]);if(x&&$(p[1]))$(p[1]).value=x.slice(0,120)});["amt","rev"].forEach(function(k){var x=(q.get(k)||"").trim();if(/^\$?[\d,]+(\.\d\d)?$/.test(x))$(k).value=money(x)});var sq=(q.get("state")||"").trim();$("st").value=STATES[sq.toLowerCase()]||(/^[a-z]{2}$/i.test(sq)?sq.toUpperCase():"")}catch(e){}
+var DKEY="solive_apdraft",DFIELDS=["biz","dba","entity","industry","start","addr","city","st","zip","bphone","web","rev","amt","use","adv","bal","how","refby","own","ttl","pct","oemail","ophone","credit"];
+var QS=(function(){try{return new URLSearchParams(location.search)}catch(e){return null}})();
+var FROM=QS?(QS.get("from")||""):"";
+var QA=(function(){var x=QS?(QS.get("q")||""):"";return /^[0-5](,[0-5]){5}$/.test(x)?x.split(",").map(Number):null})();
+function setSel(id,val){var e=$(id);if(!e||!val)return false;for(var i=0;i<e.options.length;i++){if(e.options[i].text===val){e.value=e.options[i].value||e.options[i].text;e.dispatchEvent(new Event("change"));return true}}return false}
+var NEED_USE={"Working capital":"Working capital","Equipment":"Equipment","Inventory":"Inventory","Expansion":"Expansion","Cash flow gap":"Working capital","Waiting on unpaid invoices":"Waiting on unpaid invoices"};
+var FIN_ADV={"None":"None","A loan or line of credit":"1","1 cash advance":"1"};
+var E_NEED=["Working capital","Equipment","Inventory","Expansion","Cash flow gap","Waiting on unpaid invoices"],E_AMT=["$10K to $25K","$25K to $100K","$100K to $250K","$250K+"],E_TIB=["Under 6 months","6 to 12 months","1 to 2 years","2 years or more"],E_REV=["Under $10K","$10K to $25K","$25K to $50K","$50K to $100K","$100K or more"],E_CRED=["Below 600","","","680 to 719","720 or higher","Not sure"],E_FIN=["None","A loan or line of credit","1 cash advance","2 or more cash advances"];
+var hints=[];
+function hint(id,text){var e=$(id);if(!e||!text)return;var p=document.createElement("p");p.className="ap-fhint";p.textContent=text;var w=e.parentNode.tagName==="DIV"&&e.parentNode.parentNode.className.indexOf("ap-")===0?e.parentNode:null;if(w)w.appendChild(p);else e.insertAdjacentElement("afterend",p)}
+function fromAnswers(){
+  if(FROM!=="eligibility"&&FROM!=="summary")return;
+  var useV=QS.get("use")||"",advV=QS.get("adv")||"",got=[];
+  if(QA){useV=useV||E_NEED[QA[0]];advV=advV||E_FIN[QA[5]]}
+  if(!v("use")&&(setSel("use",NEED_USE[useV]||useV)))got.push("use of funds");
+  if(!v("adv")&&(setSel("adv",FIN_ADV[advV]||advV)))got.push("current advances");
+  if(QA){
+    if(!v("credit")&&E_CRED[QA[4]]&&setSel("credit",E_CRED[QA[4]]))got.push("credit range");
+    if(!v("amt")){hint("amt","You said "+E_AMT[QA[1]]+". Enter the exact amount you want.")}
+    if(!v("rev")){hint("rev","You said "+E_REV[QA[3]]+". Enter your average from recent bank statements.")}
+    if(!v("start"))hint("start","You said "+E_TIB[QA[2]].toLowerCase()+" in business.");
+  }
+  if(v("st"))got.unshift("state");
+  if(v("rev"))got.push("monthly revenue");if(v("amt"))got.push("amount");
+  var box=$("apPre");if(box){box.hidden=false;if(!QA)$("apPreT").textContent="Your saved answers are filled in";$("apPreList").textContent=got.length?"Filled in from your answers: "+got.join(", ")+".":"Your eligibility answers are noted below as hints."}
+}
+function readDraft(){try{var d=JSON.parse(localStorage.getItem(DKEY)||"null");if(!d||!d.t||Date.now()-d.t>30*864e5){localStorage.removeItem(DKEY);return null}return d}catch(e){return null}}
+function saveDraft(){try{var f={},n=0;DFIELDS.forEach(function(id){var x=v(id);if(x){f[id]=x;n++}});if(!n)return;localStorage.setItem(DKEY,JSON.stringify({t:Date.now(),f:f}))}catch(e){}}
+function clearDraft(){try{localStorage.removeItem(DKEY)}catch(e){}}
+window.soliveClearDraft=clearDraft;
+var dr=readDraft();
+if(dr&&dr.f){
+  var urlSet={};["biz","own","oemail","ophone","st","amt","rev"].forEach(function(id){if(v(id))urlSet[id]=1});
+  var n=0;DFIELDS.forEach(function(id){var x=dr.f[id];if(x&&!urlSet[id]&&$(id)){var e=$(id);if(e.tagName==="SELECT"){if(setSel(id,x))n++}else{e.value=String(x).slice(0,200);n++}}});
+  if(n){var rb=$("apRestore");if(rb){rb.hidden=false;$("apRestoreClear").onclick=function(){clearDraft();location.href=location.pathname+location.search}}}
+}
+fromAnswers();
+(function(){var m=$("apMore");if(m&&(v("dba")||v("web")||v("how")||v("refby")))m.open=true;if(v("how")==="Referred by someone")$("whoWrap").hidden=false;if(v("adv")&&v("adv")!=="None")$("balWrap").hidden=false})();
+var dt=null;form.addEventListener("input",function(){clearTimeout(dt);dt=setTimeout(saveDraft,400)});form.addEventListener("change",function(){clearTimeout(dt);dt=setTimeout(saveDraft,200)});
+(function(){
+  var lb=$("apLater"),lf=$("apLaterForm");if(!lb||!lf)return;
+  lb.onclick=function(){lf.hidden=!lf.hidden;if(!lf.hidden){if(!v("apLaterEmail")&&v("oemail"))$("apLaterEmail").value=v("oemail");try{$("apLaterEmail").focus()}catch(e){}}};
+  lf.querySelector("button").onclick=function(){
+    var em=v("apLaterEmail"),le=$("apLaterErr");le.textContent="";
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){le.textContent="Please enter a valid email.";return}
+    if(/^\s*(tx|texas)\.?\s*$/i.test(v("st"))){le.textContent="We aren't able to work with Texas businesses at this time.";return}
+    saveDraft();
+    var btn=this;btn.disabled=true;
+    var p={source:"resume",email:em,contact_name:v("own"),business_name:v("biz"),phone:v("ophone"),state:v("st"),amount:money(v("amt")),monthly_revenue:money(v("rev")),need:v("use"),existing_financing:v("adv"),product_interest:PRODUCT};
+    if(QA)p.message="q:"+QA.join(",");
+    var done=function(ok){btn.disabled=false;if(ok){lf.hidden=true;lb.hidden=true;$("apLaterDone").hidden=false;try{if(window.gtag)gtag("event","resume_request",{form_id:"full_application",step:step+1})}catch(e){}}else le.textContent="We could not send the link right now. Please try again in a minute."};
+    var r=window.soliveAddLead?window.soliveAddLead(p):null;
+    if(r&&r.then)r.then(function(x){done(!!(x&&x.ok))});else done(false);
+  };
+})();
+
 
 var REQ=[["biz","ein","entity","industry","start","addr","city","st","zip","bphone","rev","amt","use","adv"],["own","ttl","pct","oemail","ophone","haddr","hcity","hst","hzip","dob","ssn","credit"]];
 function check(s){
@@ -44,7 +100,7 @@ function check(s){
   return true;
 }
 function show(){
-  panes.forEach(function(p,i){p.classList.toggle("on",i===step)});prog.forEach(function(p,i){p.classList.toggle("on",i<=step)});
+  panes.forEach(function(p,i){p.classList.toggle("on",i===step)});if(step)["apPre","apRestore"].forEach(function(id){var e=$(id);if(e)e.hidden=true});prog.forEach(function(p,i){p.classList.toggle("on",i<=step)});
   back.style.display=step?"":"none";next.textContent=step===3?"Sign and submit":"Continue";err.textContent="";
   if(step===3){review();setTimeout(size,0)}
   var t=form.getBoundingClientRect().top+window.scrollY-90;if(window.scrollY>t)window.scrollTo({top:t,behavior:"smooth"});
@@ -188,7 +244,7 @@ async function submit(){
     pdfUrl=URL.createObjectURL(blob);
     $("doneNo").textContent=meta.app_no;var a=$("doneDl");a.href=pdfUrl;a.setAttribute("download","Solive Funding Application "+meta.app_no+".pdf");
     if(failed.length){var w=document.createElement("p");w.textContent="These files did not upload: "+failed.join(", ")+". Please email them to info@solivefunding.com.";a.parentNode.insertBefore(w,a)}
-    form.hidden=true;$("apDone").hidden=false;$("apDone").scrollIntoView({behavior:"smooth",block:"start"});
+    clearDraft();form.hidden=true;$("apDone").hidden=false;$("apDone").scrollIntoView({behavior:"smooth",block:"start"});
   }catch(e){
     stat.textContent="";err.textContent="Something went wrong submitting your application. Please try again, or email us at info@solivefunding.com.";
     next.disabled=false;back.disabled=false;

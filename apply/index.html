@@ -29,8 +29,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=103f4ace">
-<link rel="stylesheet" href="/assets/apply.css?v=52e8f6ca">
+<link rel="stylesheet" href="/assets/site.css?v=d9921dcf">
+<link rel="stylesheet" href="/assets/apply.css?v=fa2ff133">
 
 
 
@@ -48,7 +48,8 @@
 <a href="/industries/">Industries</a>
 <a href="/#how">How It Works</a>
 <a href="/learn/">FAQ</a>
-<a href="/apply/" class="cta">Apply Now</a>
+<a href="/apply/" class="nap">Apply Now</a>
+<a href="/eligibility/" class="cta">Check Eligibility</a>
 </nav>
 </div>
 <div class="mega" id="mega"><div class="wrap grid" id="megagrid"><a href="/business-financing/small-business-loans/">Small Business Loans</a><a href="/business-financing/unsecured-business-loans/">Unsecured Business Loans</a><a href="/business-financing/working-capital-financing/">Working Capital Financing</a><a href="/business-financing/business-lines-of-credit/">Business Lines of Credit</a><a href="/business-financing/merchant-cash-advances/">Merchant Cash Advances</a><a href="/business-financing/equipment-financing/">Equipment Financing</a><a href="/business-financing/equipment-leasing/">Equipment Leasing</a><a href="/business-financing/invoice-factoring/">Invoice Factoring</a><a href="/business-financing/purchase-order-financing/">Purchase Order Financing</a><a href="/business-financing/inventory-financing/">Inventory Financing</a><a href="/business-financing/revenue-based-financing/">Revenue Based Financing</a><a href="/business-financing/business-acquisition-financing/">Business Acquisition Financing</a></div></div>
@@ -64,10 +65,11 @@
 <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="sxq7">Leave this field empty</label><input type="text" id="sxq7" name="sxq7" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore></div>
 <div class="prog" id="apProg"><div class="on">1. Business<i></i></div><div>2. Owner<i></i></div><div>3. Documents<i></i></div><div>4. Sign<i></i></div></div>
 
+<div class="ap-pre" id="apPre" hidden><b id="apPreT">Your eligibility answers carried over</b><p id="apPreList"></p><p>Check what we filled in, then add the rest. Hints under a field show what you told us.</p></div>
+<div class="ap-pre ap-restore" id="apRestore" hidden><b>Welcome back</b><p>We restored the answers you saved on this device. Your EIN, date of birth and Social Security number are never saved here.</p><button type="button" class="ap-link" id="apRestoreClear">Start over</button></div>
 <div class="pane on">
 <h2 class="ap-h">Business information</h2>
 <label for="biz">Business legal name</label><input type="text" id="biz" autocomplete="organization" required>
-<label for="dba">DBA, if different <span class="ap-opt">(optional)</span></label><input type="text" id="dba">
 <div class="ap-2">
 <div><label for="ein">EIN (tax ID)</label><input type="text" id="ein" inputmode="numeric" placeholder="12-3456789" maxlength="10" required></div>
 <div><label for="entity">Business type</label><select id="entity" required><option value="">Choose one</option><option>LLC</option><option>Corporation</option><option>S Corporation</option><option>Partnership</option><option>Sole proprietorship</option></select></div>
@@ -84,7 +86,7 @@
 </div>
 <div class="ap-2">
 <div><label for="bphone">Business phone</label><input type="tel" id="bphone" autocomplete="tel" required></div>
-<div><label for="web">Website <span class="ap-opt">(optional)</span></label><input type="text" id="web" placeholder="yourbusiness.com"></div>
+<div></div>
 </div>
 <div class="ap-2">
 <div><label for="rev">Average monthly revenue</label><input type="text" id="rev" inputmode="numeric" placeholder="$85,000" required></div>
@@ -95,8 +97,12 @@
 <div><label for="adv">Current business advances or loans</label><select id="adv" required><option value="">Choose one</option><option>None</option><option>1</option><option>2</option><option>3 or more</option></select></div>
 </div>
 <div id="balWrap" hidden><label for="bal">Total balance still owed</label><input type="text" id="bal" inputmode="numeric" placeholder="$20,000"></div>
-<label for="how">How did you hear about us? <span class="ap-opt">(optional)</span></label><select id="how"><option value="">Choose one</option><option>Referred by someone</option><option>Google search</option><option>Instagram or Facebook</option><option>Email from Solivé</option><option>Other</option></select>
+<details class="ap-more" id="apMore"><summary>More details <span class="ap-opt">(optional)</span></summary>
+<label for="dba">DBA, if different</label><input type="text" id="dba">
+<label for="web">Website</label><input type="text" id="web" placeholder="yourbusiness.com">
+<label for="how">How did you hear about us?</label><select id="how"><option value="">Choose one</option><option>Referred by someone</option><option>Google search</option><option>Instagram or Facebook</option><option>Email from Solivé</option><option>Other</option></select>
 <div id="whoWrap" hidden><label for="refby">Who referred you?</label><input type="text" id="refby" placeholder="Name and company"></div>
+</details>
 </div>
 
 <div class="pane">
@@ -149,6 +155,9 @@
 <div class="err" id="apErr" role="alert"></div>
 <p class="ap-status" id="apStatus" role="status"></p>
 <div class="row"><button type="button" class="btn s" id="apBack" style="display:none">Back</button><button type="button" class="btn p" id="apNext">Continue</button></div>
+<div class="ap-later"><button type="button" class="ap-link" id="apLater">Finish later? Email me a link</button>
+<div id="apLaterForm" class="ap-laterf" hidden><label for="apLaterEmail">Email</label><div class="ap-laterrow"><input type="email" id="apLaterEmail" autocomplete="email"><button type="button" class="btn p">Send link</button></div><p class="err" id="apLaterErr" role="alert"></p><p class="ap-laterfine">We save your answers on this device and email you a link back. Sensitive details like your EIN and Social Security number are not saved or emailed.</p></div>
+<p class="ap-laterdone" id="apLaterDone" hidden role="status">Link sent. Check your inbox. Your answers are saved on this device.</p></div>
 </form>
 
 <div class="form ap-done" id="apDone" hidden>
@@ -167,9 +176,9 @@
 <div class="disc"><p class="legal"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/financing-disclosures/">Financing Disclosures</a><a href="/state-availability/">State Availability</a><a href="/affiliate-compensation-disclosure/">Affiliate Compensation Disclosure</a><a href="/cookie-policy/">Cookie Policy</a><a href="/electronic-communications-consent/">Electronic Communications Consent</a><a href="/accessibility/">Accessibility</a></p>
 <p style="margin:0 0 12px">Solivé is an independent financial brokerage and referral service, not a direct lender. We connect customers with third-party financing providers and may receive compensation from our partners. All financing is subject to eligibility, underwriting, approval, and provider terms. Approval is not guaranteed. We do not charge upfront brokerage fees. Services are available only in jurisdictions where permitted. In California, we arrange merchant cash advances and invoice factoring only. Solivé Funding, 1846 E. Innovation Park Dr., Ste 100, Oro Valley, AZ 85755. 805-947-0920.</p>
 <p style="margin:0" id="foot"><a href="mailto:info@solivefunding.com">info@solivefunding.com</a> &middot; <a href="https://www.facebook.com/1434854739719058" rel="me noopener" target="_blank">Facebook</a> &middot; <a href="https://www.instagram.com/solivefunding/" rel="me noopener" target="_blank">Instagram</a></p></div>
-</div></footer><script src="/assets/site.js?v=21357a4e" defer></script>
+</div></footer><script src="/assets/site.js?v=3a52cc4d" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js" defer></script>
-<script src="/assets/apply.js?v=b2d71340" defer></script>
+<script src="/assets/apply.js?v=ce0b036d" defer></script>
 </body>
 </html>

@@ -50,3 +50,89 @@
 .el-fine{margin:18px 0 0;font-size:12px;color:#55706A}
 .el-faq{padding-top:56px}
 @media (max-width:700px){.el-hero h1{font-size:36px}.el-form,.el-res{padding:22px}.el-form .opts,.el-hint{margin-left:0}}
+
+.el-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.el-form{padding:36px 40px;gap:22px}
+.el-form fieldset[hidden]{display:none}
+.el-form legend{font:600 34px/1.2 var(--serif);margin-bottom:6px}
+.el-form .opts,.el-hint{margin-left:0}
+.el-form .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.el-form .opts button{min-height:60px;border-radius:8px;border:1.5px solid #C3D2CD;text-align:left;padding:0 18px;font-size:16px;font-weight:600}
+.el-form select{margin-top:16px;min-height:56px;font-size:16px}
+.el-sr{position:absolute;left:-9999px}
+.el-prog{display:flex;flex-direction:column;gap:8px}
+.el-progt{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:#35504a}
+.el-pbar{height:6px;background:#E6EFEA;border-radius:6px;overflow:hidden}
+.el-pbar i{display:block;height:100%;width:0;background:var(--green);border-radius:6px;transition:width .3s}
+.el-nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:20px}
+.el-back{background:none;border:0;color:var(--green);font:600 15px var(--sans);min-height:48px;padding:0 4px;cursor:pointer}
+.el-next{min-height:52px}
+.el-side{display:flex;flex-direction:column;gap:16px}
+.el-ansbox{background:var(--green);color:#fff;border-radius:12px;padding:24px}
+.el-ansbox dl{margin:12px 0 0;display:flex;flex-direction:column}
+.el-ansbox dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #33504a;font-size:14px}
+.el-ansbox dl div:last-child{border-bottom:0}
+.el-ansbox dt{color:#C3D2CD}
+.el-ansbox dd{margin:0;font-weight:600;text-align:right}
+.el-ansbox .el-pending dd,.el-ansbox .el-pending dt{color:#8FA9A1;font-weight:400}
+.el-nextbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-size:14px;color:#4a5d57}
+.el-nextbox b{color:var(--ink)}
+.el-nextbox p{margin:8px 0 0}
+.el-rhead{display:flex;flex-direction:column;gap:6px;margin-bottom:24px}
+.el-rhead h2{font-size:40px}
+.el-rhead p{margin:0;color:#4a5d57;font-size:15px}
+.el-edit{align-self:flex-start;background:none;border:0;padding:0;color:var(--green);font:600 14px var(--sans);text-decoration:underline;cursor:pointer;min-height:36px}
+.el-rgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+.el-rmain{display:flex;flex-direction:column;gap:18px;min-width:0}
+.el-best{background:#fff;border:2px solid var(--green);border-radius:12px;padding:26px 30px;display:flex;flex-direction:column;gap:14px}
+.el-btop{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.el-pill{border-radius:999px;padding:5px 12px;font:700 12px var(--sans);letter-spacing:1.2px;text-transform:uppercase}
+.el-pill.strong{background:var(--green);color:#fff}
+.el-pill.explore{background:#F6EBD3;color:#6B4E12}
+.el-pill.less{background:#ECEEEC;color:#4A5552}
+.el-avail{font-size:13px;font-weight:600;color:#35504a}
+.el-best h3{font-size:30px}
+.el-best h3 a{color:inherit;text-decoration:none}
+.el-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.el-stats span{display:block;font:700 11px var(--sans);letter-spacing:1.4px;text-transform:uppercase;color:#35504a}
+.el-stats b{display:block;font:600 22px/1.3 var(--serif)}
+.el-why{margin:0;font-size:15px;color:#33504a}
+.el-small{margin:0;font-size:13px;color:#4a5d57}
+.el-also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.el-also[hidden]{display:none}
+.el-acard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.el-acard b{font-size:17px}
+.el-acard b a{color:inherit;text-decoration:none}
+.el-acard p{margin:0;font-size:14px;color:#4a5d57}
+.el-k2{font:700 11px var(--sans);letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-text)}
+.el-note{margin:0;font-size:13px;color:#4a5d57}
+.el-all{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 20px}
+.el-all summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--green)}
+.el-all #elList{display:flex;flex-direction:column;gap:10px;margin:4px 0 16px}
+.el-all .el-card{border:1px solid var(--line)}
+.el-raside{display:flex;flex-direction:column;gap:16px}
+.el-ready{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.el-rtop{display:flex;justify-content:space-between;align-items:baseline}
+.el-rtop>span{font:600 28px/1 var(--serif);color:var(--green)}
+.el-rtop small{font:500 14px var(--sans);color:#4a5d57}
+.el-bar2{height:8px;background:#E6EFEA;border-radius:8px;overflow:hidden;margin:12px 0}
+.el-bar2 i{display:block;height:100%;width:0;background:var(--green);border-radius:8px}
+.el-ready p{margin:0;font-size:14px;color:#4a5d57}
+.el-go{background:var(--green);color:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.el-go h3{font-size:24px;color:#fff}
+.el-go>p{margin:0;font-size:14px;color:#E6EFEA}
+.el-go .btn{justify-content:center;width:100%}
+.el-mailbtn{background:transparent;color:#fff;border-color:#C3D2CD}
+.el-mailbtn[hidden]{display:none}
+.el-mailf{background:#fff;color:var(--ink);border-radius:10px;padding:16px}
+.el-mailf label{margin-top:8px}
+.el-mailf .chk{font-size:13px}
+.el-mailf .btn{margin-top:12px}
+.el-mailfine{margin:10px 0 0;font-size:12px;color:#4a5d57}
+.el-mailfine a{color:var(--green)}
+.el-maildone{margin:0;background:rgba(255,255,255,.1);border-radius:8px;padding:12px 14px;font-size:14px}
+.el-gofine{margin:0;font-size:12px;color:#C3D2CD;text-align:center}
+.el-raside .el-fine{margin:0}
+@media (max-width:900px){.el-grid,.el-rgrid{grid-template-columns:1fr}.el-side{order:2}.el-also,.el-stats{grid-template-columns:1fr}.el-form{padding:24px 20px}.el-form legend{font-size:26px}.el-rhead h2{font-size:30px}}
+@media (max-width:520px){.el-form .opts{grid-template-columns:1fr}}
+.el-grid[hidden],.el-rgrid[hidden],#elResults[hidden]{display:none}

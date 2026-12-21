@@ -37,7 +37,18 @@ if(lg){var b=document.createElement("button");b.type="button";b.className="linkb
 document.addEventListener("click",function(e){
 var a=e.target.closest&&e.target.closest("a");
 if(a&&/#apply$/.test(a.getAttribute("href")||""))track("cta_click",{cta_text:(a.textContent||"").trim().slice(0,40)});
+if(a&&/^\/eligibility\//.test(a.getAttribute("href")||"")&&location.pathname.indexOf("/eligibility/")!==0)track("eligibility_cta_click",{cta_id:a.getAttribute("data-cta")||(a.closest("nav")?"nav":a.closest(".ctaband")?"band":a.closest(".mbar")?"mobile_bar":"link"),page:location.pathname});
 });
+(function(){
+var p=location.pathname;
+if(/^\/(apply|eligibility|partners)\//.test(p)||!document.querySelector("footer"))return;
+var m=document.createElement("div");m.className="mbar";m.id="mbar";m.setAttribute("role","region");m.setAttribute("aria-label","Check eligibility");
+m.innerHTML='<small>No credit check. About 60 seconds.</small><a class="btn p" href="/eligibility/" data-cta="mobile_bar">Check my eligibility</a>';
+document.body.appendChild(m);document.body.classList.add("hasmbar");
+function sync(){m.hidden=!!document.getElementById("cc")}
+sync();
+try{new MutationObserver(sync).observe(document.body,{childList:true})}catch(e){}
+})();
 var hamb=$("#hamb"),links=$("#links"),dd=$("#dd"),mega=$("#mega");
 if(hamb&&links){
 hamb.onclick=function(){var o=links.classList.toggle("open");hamb.setAttribute("aria-expanded",o)};
