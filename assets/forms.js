@@ -21,7 +21,7 @@ var nm=$("pfName").value.trim(),em=$("pfEmail").value.trim();
 if(!nm||!EM.test(em)){err.textContent="Please enter your name and a valid email.";return}
 if(!$("pfAgree").checked){err.textContent="Please check the box to agree to the Referral Partner Terms.";return}
 var b=$("pfBtn");b.disabled=true;
-rpc("solive_partner_signup",{p:{name:nm,firm:$("pfFirm").value.trim(),email:em,phone:$("pfPhone").value.trim(),state:$("pfState").value.trim(),partner_type:$("pfType").value,agreed:"true",terms_version:"1"}}).then(function(r){pf.hidden=true;$("pfDone").hidden=false;
+rpc("solive_partner_signup",{p:{name:nm,firm:$("pfFirm").value.trim(),email:em,phone:$("pfPhone").value.trim(),state:$("pfState").value.trim(),partner_type:$("pfType").value,agreed:"true",terms_version:"2"}}).then(function(r){pf.hidden=true;$("pfDone").hidden=false;
 if(r&&r.code){var link="https://solivefunding.com/?ref="+r.code;$("pfMsg").textContent="Your referral code is "+r.code+". Share this link with clients who need funding:";var a=$("pfLink");a.href=link;a.textContent=link;a.hidden=false}
 else{$("pfMsg").textContent="You are already signed up. We will email your referral link again to "+em+"."}
 track("partner_signup")}).catch(function(){b.disabled=false;err.textContent="Something went wrong. Please try again or email info@solivefunding.com."})})}
