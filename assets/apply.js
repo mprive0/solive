@@ -36,6 +36,7 @@ function check(s){
   if(s<2)REQ[s].forEach(function(id){var e=$(id);e.classList.remove("bad");if(!v(id)){bad.push(id);e.classList.add("bad")}});
   if(s===0){if(v("ein")&&digits(v("ein")).length!==9)bad.push("ein");if(v("start")&&!/^(0[1-9]|1[0-2])\/(19|20)\d\d$/.test(v("start")))bad.push("start");if(v("zip")&&v("zip").length!==5)bad.push("zip")}
   if(s===1){if(v("ssn")&&digits(v("ssn")).length!==9)bad.push("ssn");if(v("dob")&&!/^(0[1-9]|1[0-2])\/(0[1-9]|[12]\d|3[01])\/(19|20)\d\d$/.test(v("dob")))bad.push("dob");if(v("oemail")&&!/^\S+@\S+\.\S+$/.test(v("oemail")))bad.push("oemail");var p=parseInt(v("pct"),10);if(v("pct")&&(!(p>0)||p>100))bad.push("pct")}
+  if(s===0&&/^\s*(tx|texas)\.?\s*$/i.test(v("st"))){$("st").classList.add("bad");err.textContent="We aren't able to work with Texas businesses at this time.";try{$("st").focus()}catch(e){}return false}
   bad.forEach(function(id){$(id).classList.add("bad")});
   if(bad.length){err.textContent="Please check the highlighted fields.";var f=$(bad[0]);try{f.focus({preventScroll:false})}catch(e){}return false}
   if(s===2&&!files.stm.length&&!$("later").checked){err.textContent="Please add your bank statements, or check the box to email them later.";return false}

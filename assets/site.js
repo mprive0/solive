@@ -78,6 +78,7 @@ var val=function(n){return(document.querySelector('[name="'+n+'"]')||{}).value||
 next.onclick=async function(){
 if(step===0&&(!data.need||!data.amount)){err.textContent="Please choose what the funding is for and an amount.";return}
 if(step===1&&(!val("business").trim()||!val("state").trim())){err.textContent="Please enter your business name and state.";return}
+if(step===1&&/^\s*(tx|texas)\.?\s*$/i.test(val("state"))){err.textContent="We aren't able to work with Texas businesses at this time.";return}
 if(step<2){step++;show();track("form_step",{form_id:"funding_inquiry",step:step+1});return}
 if(!val("name").trim()||!/^\S+@\S+\.\S+$/.test(val("email"))){err.textContent="Please enter your name and a valid email.";return}
 if(!$("#consent").checked){err.textContent="Please agree to the Privacy Policy and partner sharing to continue.";return}
